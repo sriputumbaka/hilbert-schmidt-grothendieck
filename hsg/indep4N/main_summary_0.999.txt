@@ -1,0 +1,17 @@
+class 09 tau in [0.5,0.999] : PROVED  charts 8 boxes 29084 leaves 14546 stuck 0  wall 1s
+class 10 tau in [0.5,0.999] : PROVED  charts 8 boxes 36648 leaves 18328 stuck 0  wall 0s
+class 11 tau in [0.5,0.999] : PROVED  charts 8 boxes 5724 leaves 2866 stuck 0  wall 0s
+class 12 tau in [0.5,0.999] : PROVED  charts 8 boxes 7704 leaves 3856 stuck 0  wall 1s
+class 13 tau in [0.5,0.999] : PROVED  charts 8 boxes 8488 leaves 4248 stuck 0  wall 0s
+class 15 tau in [0.5,0.999] : PROVED  charts 8 boxes 1257304 leaves 628656 stuck 0  wall 10s
+class 16 tau in [0.5,0.999] : PROVED  charts 8 boxes 610176 leaves 305092 stuck 0  wall 7s
+class 17 tau in [0.5,0.999] : PROVED  charts 8 boxes 75440 leaves 37724 stuck 0  wall 2s
+class 18 tau in [0.5,0.999] : PROVED  charts 8 boxes 55812 leaves 27910 stuck 0  wall 1s
+class 19 tau in [0.5,0.999] : PROVED  charts 8 boxes 20088 leaves 10048 stuck 0  wall 0s
+class 20 tau in [0.5,0.999] : PROVED  charts 8 boxes 72032 leaves 36020 stuck 0  wall 1s
+class 21 tau in [0.5,0.999] : PROVED  charts 8 boxes 174028 leaves 87018 stuck 0  wall 2s
+class 22 tau in [0.5,0.999] : PROVED  charts 8 boxes 113828 leaves 56918 stuck 0  wall 2s
+class 23 tau in [0.5,0.999] : PROVED  charts 8 boxes 28636 leaves 14322 stuck 0  wall 0s
+class 24 tau in [0.5,0.999] : PROVED  charts 8 boxes 186172 leaves 93090 stuck 0  wall 4s
+class 25 tau in [0.5,0.999] : PROVED  charts 8 boxes 38328 leaves 19168 stuck 0  wall 1s
+class 14 tau in [0.5,0.999] : PROVED  charts 8 boxes 3942872 leaves 1971440 stuck 0  wall 54s

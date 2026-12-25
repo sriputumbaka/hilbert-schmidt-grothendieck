@@ -1,0 +1,380 @@
+### modelprove 2 1 1 1 1 -1   (0.2 s)
+MODEL level 0 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0400390625 (float estimate 1.00000, retries 0) boxes 270 leaves 136 (shares 136, nest 0) maxdepth 7 worst leaf 1.031998
+RESULT 1.0400390625
+
+### modelprove 2 1 1 3 1 -1   (0.2 s)
+MODEL level 0 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0400390625 (float estimate 1.00000, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 7 worst leaf 1.037310
+RESULT 1.0400390625
+
+### modelprove 2 1 2 2 2 -2   (0.2 s)
+MODEL level 0 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 2.031746
+RESULT 2.0400390625
+
+### modelprove 2 1 3 3 1 -1   (0.0 s)
+MODEL level 0 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3740234375 (float estimate 0.33333, retries 0) boxes 42 leaves 22 (shares 22, nest 0) maxdepth 5 worst leaf 0.368445
+RESULT 0.3740234375
+
+### modelprove 2 1 3 5 1 -1   (0.0 s)
+MODEL level 0 g=(3,5) cols=(1,-1) : PROVED rho <= 0.30859375 (float estimate 0.26795, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 5 worst leaf 0.303318
+RESULT 0.30859375
+
+### modelprove 2 1 3 7 1 -1   (0.0 s)
+MODEL level 0 g=(3,7) cols=(1,-1) : PROVED rho <= 0.28125 (float estimate 0.24041, retries 0) boxes 28 leaves 15 (shares 15, nest 0) maxdepth 5 worst leaf 0.275708
+RESULT 0.28125
+
+### modelprove 2 1 4 4 2 -2   (0.0 s)
+MODEL level 0 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0400390625 (float estimate 1.00000, retries 0) boxes 102 leaves 52 (shares 52, nest 0) maxdepth 7 worst leaf 1.039026
+RESULT 1.0400390625
+
+### modelprove 2 1 5 5 1 -1   (0.0 s)
+MODEL level 0 g=(5,5) cols=(1,-1) : PROVED rho <= 0.240234375 (float estimate 0.20000, retries 0) boxes 22 leaves 12 (shares 12, nest 0) maxdepth 4 worst leaf 0.238337
+RESULT 0.240234375
+
+### modelprove 2 1 6 6 2 -2   (0.0 s)
+MODEL level 0 g=(6,6) cols=(2,-2) : PROVED rho <= 0.70703125 (float estimate 0.66667, retries 0) boxes 66 leaves 34 (shares 34, nest 0) maxdepth 6 worst leaf 0.699193
+RESULT 0.70703125
+
+### modelprove 4 1 1 1 1 3 1 -1 -1 1   (0.1 s)
+MODEL level 0 g=(1,1,1,3) cols=(1,-1,-1,1) : PROVED rho <= 2.0400390625 (float estimate 1.99936, retries 0) boxes 25486 leaves 12745 (shares 12745, nest 0) maxdepth 25 worst leaf 2.040036
+RESULT 2.0400390625
+
+### modelprove 4 1 1 1 3 3 1 -1 -1 1   (0.2 s)
+MODEL level 0 g=(1,1,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.37109375 (float estimate 1.33093, retries 0) boxes 162450 leaves 81227 (shares 81227, nest 0) maxdepth 24 worst leaf 1.371093
+RESULT 1.37109375
+
+### modelprove 4 1 1 1 3 5 1 -1 -1 1   (0.2 s)
+MODEL level 0 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.306640625 (float estimate 1.26615, retries 0) boxes 114364 leaves 57184 (shares 57184, nest 0) maxdepth 24 worst leaf 1.306641
+RESULT 1.306640625
+
+### modelprove 3 2 1 1 2 0 1 -1 1 0 -1   (0.3 s)
+  MODEL level 1 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+  MODEL level 1 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+MODEL level 0 g=(1,1,2) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 2.0458984375 (float estimate 2.00586, retries 0) boxes 67589 leaves 33796 (shares 33201, nest 595) maxdepth 21 worst leaf 2.045897
+RESULT 2.0458984375
+
+### modelprove 3 2 1 3 4 0 1 -1 1 0 -1   (0.2 s)
+  MODEL level 1 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+  MODEL level 1 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+  MODEL level 1 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+MODEL level 0 g=(1,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 1.3740234375 (float estimate 1.33383, retries 0) boxes 4099 leaves 2051 (shares 2027, nest 24) maxdepth 19 worst leaf 1.374015
+RESULT 1.3740234375
+
+### modelprove 3 2 3 3 4 0 1 -1 1 0 -1   (0.1 s)
+  MODEL level 1 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+MODEL level 0 g=(3,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 0.880859375 (float estimate 0.84041, retries 0) boxes 1693 leaves 848 (shares 848, nest 0) maxdepth 13 worst leaf 0.880763
+RESULT 0.880859375
+
+### modelprove 3 2 3 4 5 0 2 -2 1 0 -1   (0.2 s)
+  MODEL level 1 g=(4,6) cols=(2,-2) : PROVED rho <= 0.87109375 (float estimate 0.84041, retries 0) boxes 86 leaves 44 (shares 44, nest 0) maxdepth 7 worst leaf 0.870563
+  MODEL level 1 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+MODEL level 0 g=(3,4,5) cols=(0,2,-2)(1,0,-1) : PROVED rho <= 1.625 (float estimate 1.58419, retries 0) boxes 3999 leaves 2001 (shares 1999, nest 2) maxdepth 15 worst leaf 1.624998
+RESULT 1.625
+
+### modelprove 3 2 4 4 6 0 2 -2 2 0 -2   (0.1 s)
+  MODEL level 1 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+MODEL level 0 g=(4,4,6) cols=(0,2,-2)(2,0,-2) : PROVED rho <= 2.400390625 (float estimate 2.35948, retries 0) boxes 6809 leaves 3406 (shares 3406, nest 0) maxdepth 16 worst leaf 2.400364
+RESULT 2.400390625
+
+### modelprove 4 2 1 1 2 2 0 0 1 -1 1 1 -1 -1   (2.6 s)
+  MODEL level 1 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+  MODEL level 1 g=(1,1,1,3) cols=(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 1.99955, retries 0) boxes 30808 leaves 15406 (shares 15406, nest 0) maxdepth 27 worst leaf 2.030272
+  MODEL level 1 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+MODEL level 0 g=(1,1,2,2) cols=(0,0,1,-1)(1,1,-1,-1) : PROVED rho <= 2.3740234375 (float estimate 2.33340, retries 0) boxes 1764160 leaves 882082 (shares 830116, nest 51966) maxdepth 36 worst leaf 2.374023
+RESULT 2.3740234375
+
+### modelprove 4 2 1 1 2 4 0 0 1 -1 1 1 -1 -1   (1.4 s)
+  MODEL level 1 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+  MODEL level 1 g=(1,1,1,5) cols=(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 1.99954, retries 0) boxes 19110 leaves 9557 (shares 9557, nest 0) maxdepth 27 worst leaf 2.030272
+  MODEL level 1 g=(1,1,3,3) cols=(1,1,-1,-1) : PROVED rho <= 2.029296875 (float estimate 1.99860, retries 0) boxes 10312 leaves 5158 (shares 5158, nest 0) maxdepth 27 worst leaf 2.029261
+  MODEL level 1 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+MODEL level 0 g=(1,1,2,4) cols=(0,0,1,-1)(1,1,-1,-1) : PROVED rho <= 2.33203125 (float estimate 2.29113, retries 0) boxes 825512 leaves 412758 (shares 402340, nest 10418) maxdepth 33 worst leaf 2.332031
+RESULT 2.33203125
+
+### modelprove 4 2 1 1 3 3 0 0 2 -2 1 1 -1 -1   (29.9 s)
+  MODEL level 1 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+  MODEL level 1 g=(1,1,1,5) cols=(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 1.99954, retries 0) boxes 19110 leaves 9557 (shares 9557, nest 0) maxdepth 27 worst leaf 2.030272
+  MODEL level 1 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1042 leaves 522 (shares 522, nest 0) maxdepth 9 worst leaf 2.015717
+MODEL level 0 g=(1,1,3,3) cols=(0,0,2,-2)(1,1,-1,-1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 20945332 leaves 10472668 (shares 10164458, nest 308210) maxdepth 39 worst leaf 3.040039
+RESULT 3.0400390625
+
+### modelprove 4 2 1 2 2 3 0 1 -1 0 1 -1 -1 1   (0.4 s)
+  MODEL level 1 g=(1,1,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.3623046875 (float estimate 1.33222, retries 0) boxes 251896 leaves 125950 (shares 125950, nest 0) maxdepth 25 worst leaf 1.362304
+  MODEL level 1 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+  MODEL level 1 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+MODEL level 0 g=(1,2,2,3) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 45998 leaves 23001 (shares 22572, nest 429) maxdepth 25 worst leaf 2.040036
+RESULT 2.0400390625
+
+### modelprove 4 2 1 2 2 5 0 1 -1 0 1 -1 -1 1   (0.3 s)
+  MODEL level 1 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.296875 (float estimate 1.26672, retries 0) boxes 184092 leaves 92048 (shares 92048, nest 0) maxdepth 25 worst leaf 1.296875
+  MODEL level 1 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+  MODEL level 1 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+MODEL level 0 g=(1,2,2,5) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 22452 leaves 11228 (shares 10798, nest 430) maxdepth 25 worst leaf 2.040010
+RESULT 2.0400390625
+
+### modelprove 4 2 1 3 3 5 0 2 -2 0 1 -1 -1 1   (0.3 s)
+  MODEL level 1 g=(1,1,5,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2265625 (float estimate 1.19610, retries 0) boxes 167426 leaves 83715 (shares 83715, nest 0) maxdepth 25 worst leaf 1.226562
+  MODEL level 1 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+  MODEL level 1 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1042 leaves 522 (shares 522, nest 0) maxdepth 9 worst leaf 2.015717
+MODEL level 0 g=(1,3,3,5) cols=(0,2,-2,0)(1,-1,-1,1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 15978 leaves 7991 (shares 7675, nest 316) maxdepth 26 worst leaf 3.040009
+RESULT 3.0400390625
+
+### modelprove 4 2 2 2 2 2 1 -1 -1 1 1 -1 1 -1   (4.0 s)
+  MODEL level 1 g=(1,1,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.3623046875 (float estimate 1.33222, retries 0) boxes 251896 leaves 125950 (shares 125950, nest 0) maxdepth 25 worst leaf 1.362304
+MODEL level 0 g=(2,2,2,2) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 2577708 leaves 1288856 (shares 1288080, nest 776) maxdepth 27 worst leaf 2.040039
+RESULT 2.0400390625
+
+### modelprove 4 2 2 2 2 4 1 -1 -1 1 1 -1 1 -1   (1.3 s)
+  MODEL level 1 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.296875 (float estimate 1.26672, retries 0) boxes 184092 leaves 92048 (shares 92048, nest 0) maxdepth 25 worst leaf 1.296875
+  MODEL level 1 g=(1,3,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.1416015625 (float estimate 1.11135, retries 0) boxes 48190 leaves 24097 (shares 24097, nest 0) maxdepth 26 worst leaf 1.141601
+MODEL level 0 g=(2,2,2,4) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 687546 leaves 343775 (shares 343340, nest 435) maxdepth 27 worst leaf 2.040039
+RESULT 2.0400390625
+
+### modelprove 4 2 2 2 2 6 1 -1 -1 1 1 -1 1 -1   (1.1 s)
+  MODEL level 1 g=(1,1,3,7) cols=(1,-1,-1,1) : PROVED rho <= 1.2685546875 (float estimate 1.23828, retries 0) boxes 156858 leaves 78431 (shares 78431, nest 0) maxdepth 25 worst leaf 1.268554
+  MODEL level 1 g=(1,3,3,5) cols=(1,-1,1,-1) : PROVED rho <= 1.10546875 (float estimate 1.07478, retries 0) boxes 32620 leaves 16312 (shares 16312, nest 0) maxdepth 27 worst leaf 1.105469
+MODEL level 0 g=(2,2,2,6) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0400390625 (float estimate 2.00000, retries 0) boxes 563610 leaves 281807 (shares 281469, nest 338) maxdepth 27 worst leaf 2.040039
+RESULT 2.0400390625
+
+### modelprove 4 2 2 4 4 4 0 0 2 -2 2 2 -2 -2   (1.1 s)
+  MODEL level 1 g=(2,2,4,6) cols=(2,-2,-2,2) : PROVED rho <= 2.8681640625 (float estimate 2.83796, retries 0) boxes 967486 leaves 483745 (shares 483745, nest 0) maxdepth 29 worst leaf 2.868164
+  MODEL level 1 g=(6,6) cols=(2,-2) : PROVED rho <= 0.697265625 (float estimate 0.66667, retries 0) boxes 70 leaves 36 (shares 36, nest 0) maxdepth 6 worst leaf 0.695180
+  MODEL level 1 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1042 leaves 522 (shares 522, nest 0) maxdepth 9 worst leaf 2.015717
+MODEL level 0 g=(2,4,4,4) cols=(0,0,2,-2)(2,2,-2,-2) : PROVED rho <= 4.0400390625 (float estimate 4.00000, retries 0) boxes 228358 leaves 114181 (shares 113522, nest 659) maxdepth 28 worst leaf 4.040037
+RESULT 4.0400390625
+
+### modelprove 4 2 3 3 3 3 1 -1 -1 1 2 -2 2 -2   (8.9 s)
+  MODEL level 1 g=(1,1,5,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2265625 (float estimate 1.19610, retries 0) boxes 167426 leaves 83715 (shares 83715, nest 0) maxdepth 25 worst leaf 1.226562
+  MODEL level 1 g=(2,2,4,4) cols=(2,-2,-2,2) : PROVED rho <= 3.0263671875 (float estimate 2.99595, retries 0) boxes 1517550 leaves 758777 (shares 758777, nest 0) maxdepth 29 worst leaf 3.026367
+MODEL level 0 g=(3,3,3,3) cols=(1,-1,-1,1)(2,-2,2,-2) : PROVED rho <= 3.3837890625 (float estimate 3.34336, retries 0) boxes 5187208 leaves 2593606 (shares 2590138, nest 3468) maxdepth 29 worst leaf 3.383789
+RESULT 3.3837890625
+
+### modelprove 4 2 3 3 3 5 1 -1 -1 1 2 -2 2 -2   (3.9 s)
+  MODEL level 1 g=(2,4,4,4) cols=(2,-2,-2,2) : PROVED rho <= 2.646484375 (float estimate 2.61626, retries 0) boxes 733362 leaves 366683 (shares 366683, nest 0) maxdepth 31 worst leaf 2.646484
+  MODEL level 1 g=(1,1,5,7) cols=(1,-1,-1,1) : PROVED rho <= 1.1982421875 (float estimate 1.16818, retries 0) boxes 141562 leaves 70783 (shares 70783, nest 0) maxdepth 25 worst leaf 1.198242
+  MODEL level 1 g=(2,2,4,6) cols=(2,-2,-2,2) : PROVED rho <= 2.865234375 (float estimate 2.83487, retries 0) boxes 1151264 leaves 575634 (shares 575634, nest 0) maxdepth 29 worst leaf 2.865234
+  MODEL level 1 g=(1,3,5,5) cols=(1,-1,-1,1) : PROVED rho <= 1.05078125 (float estimate 1.02069, retries 0) boxes 18224 leaves 9114 (shares 9114, nest 0) maxdepth 27 worst leaf 1.050780
+MODEL level 0 g=(3,3,3,5) cols=(1,-1,-1,1)(2,-2,2,-2) : PROVED rho <= 3.3154296875 (float estimate 3.27522, retries 0) boxes 1565354 leaves 782679 (shares 781378, nest 1301) maxdepth 28 worst leaf 3.315430
+RESULT 3.3154296875
+
+### modelprove 4 2 4 4 4 4 2 -2 -2 2 2 -2 2 -2   (15.7 s)
+  MODEL level 1 g=(2,2,6,6) cols=(2,-2,-2,2) : PROVED rho <= 2.6953125 (float estimate 2.66443, retries 0) boxes 795332 leaves 397668 (shares 397668, nest 0) maxdepth 28 worst leaf 2.695312
+MODEL level 0 g=(4,4,4,4) cols=(2,-2,-2,2)(2,-2,2,-2) : PROVED rho <= 4.0400390625 (float estimate 4.00001, retries 0) boxes 10390932 leaves 5195468 (shares 5194654, nest 814) maxdepth 30 worst leaf 4.040039
+RESULT 4.0400390625
+
+### modelprove 3 3 2 2 2 0 1 -1 1 -1 0 1 0 -1   (0.4 s)
+    MODEL level 2 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+    MODEL level 2 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+  MODEL level 1 g=(1,2,3) cols=(0,1,-1)(1,-1,0) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1197 leaves 600 (shares 589, nest 11) maxdepth 17 worst leaf 2.029929
+MODEL level 0 g=(2,2,2) cols=(0,1,-1)(1,-1,0)(1,0,-1) : PROVED rho <= 2.3828125 (float estimate 2.34249, retries 0) boxes 52743 leaves 26373 (shares 26016, nest 357) maxdepth 22 worst leaf 2.382810
+RESULT 2.3828125
+
+### modelprove 4 3 1 1 3 3 0 0 1 -1 0 1 -1 0 1 0 -1 0   (0.9 s)
+    MODEL level 2 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+    MODEL level 2 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+  MODEL level 1 g=(1,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 1.3642578125 (float estimate 1.33348, retries 0) boxes 5637 leaves 2820 (shares 2801, nest 19) maxdepth 20 worst leaf 1.364250
+    MODEL level 2 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+  MODEL level 1 g=(1,2,3) cols=(0,1,-1)(1,-1,0) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1197 leaves 600 (shares 589, nest 11) maxdepth 17 worst leaf 2.029929
+  MODEL level 1 g=(1,1,2) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 2.0361328125 (float estimate 2.00535, retries 0) boxes 123627 leaves 61815 (shares 61293, nest 522) maxdepth 24 worst leaf 2.036133
+    MODEL level 2 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+  MODEL level 1 g=(1,1,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 2.0615234375 (float estimate 2.00000, retries 1) boxes 7373 leaves 3688 (shares 3328, nest 360) maxdepth 18 worst leaf 2.061480
+MODEL level 0 g=(1,1,3,3) cols=(0,0,1,-1)(0,1,-1,0)(1,0,-1,0) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 48324 leaves 24164 (shares 23827, nest 337) maxdepth 25 worst leaf 3.040002
+RESULT 3.0400390625
+
+### modelprove 4 3 1 2 2 3 0 0 1 -1 0 1 0 -1 1 -1 1 -1   (8.8 s)
+    MODEL level 2 g=(1,1,1,5) cols=(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 1.99954, retries 0) boxes 19110 leaves 9557 (shares 9557, nest 0) maxdepth 27 worst leaf 2.030272
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+    MODEL level 2 g=(1,1,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.3603515625 (float estimate 1.32998, retries 0) boxes 278316 leaves 139160 (shares 139160, nest 0) maxdepth 25 worst leaf 1.360351
+    MODEL level 2 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+  MODEL level 1 g=(1,1,2,4) cols=(0,0,1,-1)(1,-1,-1,1) : PROVED rho <= 3.029296875 (float estimate 2.99921, retries 0) boxes 81650 leaves 40827 (shares 40634, nest 193) maxdepth 29 worst leaf 3.029295
+    MODEL level 2 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+    MODEL level 2 g=(1,1,3,3) cols=(1,1,-1,-1) : PROVED rho <= 2.0302734375 (float estimate 1.99966, retries 0) boxes 10104 leaves 5054 (shares 5054, nest 0) maxdepth 27 worst leaf 2.030257
+    MODEL level 2 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+  MODEL level 1 g=(1,1,2,4) cols=(0,0,1,-1)(1,1,-1,-1) : PROVED rho <= 2.330078125 (float estimate 2.29962, retries 0) boxes 919528 leaves 459766 (shares 448060, nest 11706) maxdepth 33 worst leaf 2.330078
+  MODEL level 1 g=(1,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 1.3642578125 (float estimate 1.33347, retries 0) boxes 5637 leaves 2820 (shares 2801, nest 19) maxdepth 20 worst leaf 1.364250
+    MODEL level 2 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+  MODEL level 1 g=(1,2,2,3) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 52614 leaves 26309 (shares 25853, nest 456) maxdepth 27 worst leaf 2.030266
+  MODEL level 1 g=(1,2,2,3) cols=(0,1,-1,0)(1,-1,1,-1) : PROVED rho <= 3.0302734375 (float estimate 2.99981, retries 0) boxes 88576 leaves 44290 (shares 44122, nest 168) maxdepth 29 worst leaf 3.030273
+  MODEL level 1 g=(1,2,3) cols=(0,1,-1)(1,-1,0) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1197 leaves 600 (shares 589, nest 11) maxdepth 17 worst leaf 2.029929
+MODEL level 0 g=(1,2,2,3) cols=(0,0,1,-1)(0,1,0,-1)(1,-1,1,-1) : PROVED rho <= 3.314453125 (float estimate 3.27390, retries 0) boxes 2757616 leaves 1378810 (shares 1334899, nest 43911) maxdepth 37 worst leaf 3.314453
+RESULT 3.314453125
+
+### modelprove 4 3 1 3 4 4 0 0 1 -1 0 2 -2 0 1 -1 -1 1   (3.3 s)
+    MODEL level 2 g=(1,1,3,7) cols=(1,-1,-1,1) : PROVED rho <= 1.26953125 (float estimate 1.23916, retries 0) boxes 148906 leaves 74455 (shares 74455, nest 0) maxdepth 25 worst leaf 1.269531
+    MODEL level 2 g=(5,5) cols=(1,-1) : PROVED rho <= 0.23046875 (float estimate 0.20000, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.226042
+    MODEL level 2 g=(3,7) cols=(1,-1) : PROVED rho <= 0.2705078125 (float estimate 0.24041, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 5 worst leaf 0.265496
+  MODEL level 1 g=(1,1,4,6) cols=(0,0,1,-1)(1,-1,-1,1) : PROVED rho <= 1.87109375 (float estimate 1.84039, retries 0) boxes 858210 leaves 429107 (shares 429019, nest 88) maxdepth 28 worst leaf 1.871094
+    MODEL level 2 g=(1,1,5,5) cols=(1,-1,-1,1) : PROVED rho <= 1.228515625 (float estimate 1.19849, retries 0) boxes 151070 leaves 75537 (shares 75537, nest 0) maxdepth 25 worst leaf 1.228515
+    MODEL level 2 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+    MODEL level 2 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1042 leaves 522 (shares 522, nest 0) maxdepth 9 worst leaf 2.015717
+  MODEL level 1 g=(1,3,3,5) cols=(0,2,-2,0)(1,-1,-1,1) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 17392 leaves 8698 (shares 8372, nest 326) maxdepth 28 worst leaf 3.030271
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+    MODEL level 2 g=(1,3,3,5) cols=(1,-1,1,-1) : PROVED rho <= 1.107421875 (float estimate 1.07718, retries 0) boxes 29640 leaves 14822 (shares 14822, nest 0) maxdepth 26 worst leaf 1.107419
+    MODEL level 2 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+  MODEL level 1 g=(1,2,4,5) cols=(0,1,-1,0)(1,-1,1,-1) : PROVED rho <= 2.205078125 (float estimate 2.17494, retries 0) boxes 418438 leaves 209221 (shares 209182, nest 39) maxdepth 27 worst leaf 2.205078
+    MODEL level 2 g=(4,6) cols=(2,-2) : PROVED rho <= 0.87109375 (float estimate 0.84041, retries 0) boxes 86 leaves 44 (shares 44, nest 0) maxdepth 7 worst leaf 0.870563
+  MODEL level 1 g=(3,4,5) cols=(0,2,-2)(1,0,-1) : PROVED rho <= 1.6142578125 (float estimate 1.58358, retries 0) boxes 5503 leaves 2753 (shares 2751, nest 2) maxdepth 16 worst leaf 1.614243
+    MODEL level 2 g=(2,4) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 66 leaves 34 (shares 34, nest 0) maxdepth 9 worst leaf 2.025440
+  MODEL level 1 g=(1,3,3,5) cols=(0,0,2,-2)(1,1,-1,-1) : PROVED rho <= 3.0302734375 (float estimate 2.99999, retries 0) boxes 13924 leaves 6964 (shares 6764, nest 200) maxdepth 28 worst leaf 3.030229
+  MODEL level 1 g=(2,3,5) cols=(0,1,-1)(2,-2,0) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 1267 leaves 635 (shares 622, nest 13) maxdepth 18 worst leaf 3.030025
+MODEL level 0 g=(1,3,4,4) cols=(0,0,1,-1)(0,2,-2,0)(1,-1,-1,1) : PROVED rho <= 4.0400390625 (float estimate 4.00000, retries 0) boxes 24550 leaves 12277 (shares 11707, nest 570) maxdepth 27 worst leaf 4.040028
+RESULT 4.0400390625
+
+### modelprove 4 3 1 3 5 5 0 0 2 -2 0 2 -2 0 1 -1 -1 1   (7.0 s)
+    MODEL level 2 g=(6,6) cols=(2,-2) : PROVED rho <= 0.697265625 (float estimate 0.66667, retries 0) boxes 70 leaves 36 (shares 36, nest 0) maxdepth 6 worst leaf 0.695180
+    MODEL level 2 g=(4,8) cols=(2,-2) : PROVED rho <= 0.7939453125 (float estimate 0.76393, retries 0) boxes 74 leaves 38 (shares 38, nest 0) maxdepth 7 worst leaf 0.792486
+  MODEL level 1 g=(1,1,5,7) cols=(0,0,2,-2)(1,-1,-1,1) : PROVED rho <= 2.5849609375 (float estimate 2.55487, retries 0) boxes 3141290 leaves 1570647 (shares 1570409, nest 238) maxdepth 30 worst leaf 2.584961
+    MODEL level 2 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+  MODEL level 1 g=(4,4,6) cols=(0,2,-2)(2,0,-2) : PROVED rho <= 2.390625 (float estimate 2.35968, retries 0) boxes 8537 leaves 4270 (shares 4270, nest 0) maxdepth 17 worst leaf 2.390619
+    MODEL level 2 g=(1,1,5,7) cols=(1,-1,-1,1) : PROVED rho <= 1.2001953125 (float estimate 1.16987, retries 0) boxes 127172 leaves 63588 (shares 63588, nest 0) maxdepth 25 worst leaf 1.200195
+    MODEL level 2 g=(2,6) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 9 worst leaf 2.021567
+    MODEL level 2 g=(1,3,5,5) cols=(1,1,-1,-1) : PROVED rho <= 1.0791015625 (float estimate 1.04841, retries 0) boxes 18122 leaves 9063 (shares 9063, nest 0) maxdepth 26 worst leaf 1.079101
+  MODEL level 1 g=(1,3,5,5) cols=(0,2,-2,0)(1,-1,1,-1) : PROVED rho <= 3.1669921875 (float estimate 3.13623, retries 0) boxes 819322 leaves 409663 (shares 409587, nest 76) maxdepth 29 worst leaf 3.166992
+    MODEL level 2 g=(2,2) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1042 leaves 522 (shares 522, nest 0) maxdepth 9 worst leaf 2.015717
+  MODEL level 1 g=(1,3,3,7) cols=(0,2,-2,0)(1,-1,-1,1) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 13912 leaves 6958 (shares 6665, nest 293) maxdepth 28 worst leaf 3.030263
+    MODEL level 2 g=(1,1,3,9) cols=(1,-1,-1,1) : PROVED rho <= 1.251953125 (float estimate 1.22161, retries 0) boxes 146332 leaves 73168 (shares 73168, nest 0) maxdepth 25 worst leaf 1.251953
+  MODEL level 1 g=(1,3,3,7) cols=(0,0,2,-2)(1,1,-1,-1) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 10908 leaves 5456 (shares 5313, nest 143) maxdepth 28 worst leaf 3.030263
+  MODEL level 1 g=(2,4,6) cols=(0,2,-2)(2,-2,0) : PROVED rho <= 4.0302734375 (float estimate 4.00000, retries 0) boxes 1417 leaves 710 (shares 698, nest 12) maxdepth 19 worst leaf 4.030133
+MODEL level 0 g=(1,3,5,5) cols=(0,0,2,-2)(0,2,-2,0)(1,-1,-1,1) : PROVED rho <= 5.0400390625 (float estimate 5.00000, retries 0) boxes 36950 leaves 18477 (shares 17658, nest 819) maxdepth 29 worst leaf 5.040035
+RESULT 5.0400390625
+
+### modelprove 4 3 2 2 2 2 0 0 1 -1 1 -1 0 0 1 1 -1 -1   (7.3 s)
+    MODEL level 2 g=(1,1,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.361328125 (float estimate 1.33093, retries 0) boxes 265002 leaves 132503 (shares 132503, nest 0) maxdepth 25 worst leaf 1.361328
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+    MODEL level 2 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+  MODEL level 1 g=(1,2,2,3) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 52618 leaves 26311 (shares 25857, nest 454) maxdepth 27 worst leaf 2.030266
+  MODEL level 1 g=(1,1,3,3) cols=(0,0,1,-1)(1,-1,0,0) : PROVED rho <= 1.3681640625 (float estimate 1.33727, retries 0) boxes 1343980 leaves 671992 (shares 668588, nest 3404) maxdepth 39 worst leaf 1.368164
+MODEL level 0 g=(2,2,2,2) cols=(0,0,1,-1)(1,-1,0,0)(1,1,-1,-1) : PROVED rho <= 2.38671875 (float estimate 2.34617, retries 0) boxes 2033620 leaves 1016812 (shares 1010112, nest 6700) maxdepth 33 worst leaf 2.386718
+RESULT 2.38671875
+
+### modelprove 4 3 2 2 3 3 0 0 1 -1 1 -1 -1 1 1 -1 1 -1   (7.3 s)
+    MODEL level 2 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2958984375 (float estimate 1.26532, retries 0) boxes 194232 leaves 97118 (shares 97118, nest 0) maxdepth 25 worst leaf 1.295898
+    MODEL level 2 g=(1,3,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.140625 (float estimate 1.11015, retries 0) boxes 50656 leaves 25330 (shares 25330, nest 0) maxdepth 26 worst leaf 1.140624
+  MODEL level 1 g=(2,2,2,4) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1115314 leaves 557659 (shares 557220, nest 439) maxdepth 28 worst leaf 2.030273
+    MODEL level 2 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+    MODEL level 2 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+  MODEL level 1 g=(1,2,3,4) cols=(0,1,0,-1)(1,-1,-1,1) : PROVED rho <= 2.2783203125 (float estimate 2.24748, retries 0) boxes 588646 leaves 294325 (shares 294285, nest 40) maxdepth 27 worst leaf 2.278320
+MODEL level 0 g=(2,2,3,3) cols=(0,0,1,-1)(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 3.0625 (float estimate 3.02209, retries 0) boxes 1739328 leaves 869666 (shares 868188, nest 1478) maxdepth 27 worst leaf 3.062500
+RESULT 3.0625
+
+### modelprove 4 3 2 2 3 3 0 0 1 -1 1 -1 -1 1 1 1 -1 -1   (5.6 s)
+    MODEL level 2 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2958984375 (float estimate 1.26532, retries 0) boxes 194232 leaves 97118 (shares 97118, nest 0) maxdepth 25 worst leaf 1.295898
+    MODEL level 2 g=(1,3,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.140625 (float estimate 1.11015, retries 0) boxes 50656 leaves 25330 (shares 25330, nest 0) maxdepth 26 worst leaf 1.140624
+  MODEL level 1 g=(2,2,2,4) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1115314 leaves 557659 (shares 557220, nest 439) maxdepth 28 worst leaf 2.030273
+    MODEL level 2 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+  MODEL level 1 g=(1,1,4,4) cols=(0,0,1,-1)(1,-1,-1,1) : PROVED rho <= 2.029296875 (float estimate 1.99899, retries 0) boxes 1336634 leaves 668319 (shares 668227, nest 92) maxdepth 29 worst leaf 2.029297
+    MODEL level 2 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+  MODEL level 1 g=(1,2,3,4) cols=(0,1,0,-1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 21532 leaves 10768 (shares 10589, nest 179) maxdepth 27 worst leaf 2.030256
+  MODEL level 1 g=(2,2,3,3) cols=(1,-1,-1,1)(1,-1,0,0) : PROVED rho <= 2.36328125 (float estimate 2.33277, retries 0) boxes 616724 leaves 308364 (shares 308294, nest 70) maxdepth 27 worst leaf 2.363281
+MODEL level 0 g=(2,2,3,3) cols=(0,0,1,-1)(1,-1,-1,1)(1,1,-1,-1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 149330 leaves 74667 (shares 72709, nest 1958) maxdepth 27 worst leaf 3.040038
+RESULT 3.0400390625
+
+### modelprove 4 3 2 2 3 5 0 0 1 -1 1 -1 -1 1 1 1 -1 -1   (4.7 s)
+    MODEL level 2 g=(1,1,3,7) cols=(1,-1,-1,1) : PROVED rho <= 1.26953125 (float estimate 1.23916, retries 0) boxes 148906 leaves 74455 (shares 74455, nest 0) maxdepth 25 worst leaf 1.269531
+    MODEL level 2 g=(1,3,3,5) cols=(1,-1,1,-1) : PROVED rho <= 1.103515625 (float estimate 1.07347, retries 0) boxes 36712 leaves 18358 (shares 18358, nest 0) maxdepth 27 worst leaf 1.103516
+  MODEL level 1 g=(2,2,2,6) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 912386 leaves 456195 (shares 455850, nest 345) maxdepth 28 worst leaf 2.030273
+    MODEL level 2 g=(5,5) cols=(1,-1) : PROVED rho <= 0.23046875 (float estimate 0.20000, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.226042
+    MODEL level 2 g=(3,7) cols=(1,-1) : PROVED rho <= 0.2705078125 (float estimate 0.24041, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 5 worst leaf 0.265496
+  MODEL level 1 g=(1,1,4,6) cols=(0,0,1,-1)(1,-1,-1,1) : PROVED rho <= 1.8701171875 (float estimate 1.83927, retries 0) boxes 904064 leaves 452034 (shares 451946, nest 88) maxdepth 29 worst leaf 1.870117
+  MODEL level 1 g=(1,3,4,4) cols=(0,0,1,-1)(1,1,-1,-1) : PROVED rho <= 1.3271484375 (float estimate 1.29713, retries 0) boxes 270286 leaves 135145 (shares 134902, nest 243) maxdepth 28 worst leaf 1.327148
+    MODEL level 2 g=(1,1,5,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2275390625 (float estimate 1.19682, retries 0) boxes 159174 leaves 79589 (shares 79589, nest 0) maxdepth 25 worst leaf 1.227539
+    MODEL level 2 g=(3,3,3,3) cols=(1,-1,-1,1) : PROVED rho <= 0.6962890625 (float estimate 0.66539, retries 0) boxes 53360 leaves 26682 (shares 26682, nest 0) maxdepth 20 worst leaf 0.696287
+  MODEL level 1 g=(2,2,4,4) cols=(1,-1,-1,1)(1,1,-1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 23396 leaves 11700 (shares 11468, nest 232) maxdepth 28 worst leaf 2.030271
+    MODEL level 2 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+  MODEL level 1 g=(1,2,3,6) cols=(0,1,0,-1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 17916 leaves 8960 (shares 8866, nest 94) maxdepth 27 worst leaf 2.030256
+  MODEL level 1 g=(2,3,3,4) cols=(1,-1,1,-1)(1,0,0,-1) : PROVED rho <= 2.1025390625 (float estimate 2.07180, retries 0) boxes 121518 leaves 60761 (shares 60758, nest 3) maxdepth 28 worst leaf 2.102539
+MODEL level 0 g=(2,2,3,5) cols=(0,0,1,-1)(1,-1,-1,1)(1,1,-1,-1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 42194 leaves 21099 (shares 20090, nest 1009) maxdepth 27 worst leaf 3.040038
+RESULT 3.0400390625
+
+### modelprove 4 3 2 2 4 4 0 0 2 -2 1 -1 -1 1 1 -1 1 -1   (19.0 s)
+    MODEL level 2 g=(1,1,3,7) cols=(1,-1,-1,1) : PROVED rho <= 1.26953125 (float estimate 1.23916, retries 0) boxes 148906 leaves 74455 (shares 74455, nest 0) maxdepth 25 worst leaf 1.269531
+    MODEL level 2 g=(1,3,3,5) cols=(1,-1,1,-1) : PROVED rho <= 1.103515625 (float estimate 1.07347, retries 0) boxes 36712 leaves 18358 (shares 18358, nest 0) maxdepth 27 worst leaf 1.103516
+  MODEL level 1 g=(2,2,2,6) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 912386 leaves 456195 (shares 455850, nest 345) maxdepth 28 worst leaf 2.030273
+    MODEL level 2 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+    MODEL level 2 g=(2,6) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 9 worst leaf 2.021567
+  MODEL level 1 g=(1,3,3,5) cols=(0,0,2,-2)(1,-1,-1,1) : PROVED rho <= 3.23828125 (float estimate 3.20740, retries 0) boxes 1440826 leaves 720415 (shares 720303, nest 112) maxdepth 30 worst leaf 3.238281
+MODEL level 0 g=(2,2,4,4) cols=(0,0,2,-2)(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 4.041015625 (float estimate 4.00039, retries 0) boxes 6596164 leaves 3298084 (shares 3295570, nest 2514) maxdepth 29 worst leaf 4.041016
+RESULT 4.041015625
+
+### modelprove 4 3 3 3 3 3 0 0 1 -1 1 -1 0 0 2 2 -2 -2   (13.3 s)
+    MODEL level 2 g=(2,2,4,4) cols=(2,-2,-2,2) : PROVED rho <= 3.0263671875 (float estimate 2.99595, retries 0) boxes 1517550 leaves 758777 (shares 758777, nest 0) maxdepth 29 worst leaf 3.026367
+    MODEL level 2 g=(5,5) cols=(1,-1) : PROVED rho <= 0.23046875 (float estimate 0.20000, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.226042
+    MODEL level 2 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+  MODEL level 1 g=(2,3,3,4) cols=(0,1,-1,0)(2,-2,-2,2) : PROVED rho <= 3.3984375 (float estimate 3.36784, retries 0) boxes 3514300 leaves 1757152 (shares 1749924, nest 7228) maxdepth 30 worst leaf 3.398437
+  MODEL level 1 g=(1,1,5,5) cols=(0,0,1,-1)(1,-1,0,0) : PROVED rho <= 1.234375 (float estimate 1.20358, retries 0) boxes 649812 leaves 324908 (shares 323428, nest 1480) maxdepth 39 worst leaf 1.234375
+MODEL level 0 g=(3,3,3,3) cols=(0,0,1,-1)(1,-1,0,0)(2,2,-2,-2) : PROVED rho <= 3.7998046875 (float estimate 3.75971, retries 0) boxes 2710908 leaves 1355456 (shares 1317208, nest 38248) maxdepth 30 worst leaf 3.799805
+RESULT 3.7998046875
+
+### modelprove 4 3 3 3 3 3 1 -1 -1 1 1 -1 1 -1 1 1 -1 -1   (1.5 s)
+    MODEL level 2 g=(1,3,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.080078125 (float estimate 1.04980, retries 0) boxes 29820 leaves 14912 (shares 14912, nest 0) maxdepth 26 worst leaf 1.080076
+  MODEL level 1 g=(2,2,4,4) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 770464 leaves 385234 (shares 385018, nest 216) maxdepth 28 worst leaf 2.030273
+MODEL level 0 g=(3,3,3,3) cols=(1,-1,-1,1)(1,-1,1,-1)(1,1,-1,-1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 23780 leaves 11892 (shares 9900, nest 1992) maxdepth 28 worst leaf 3.040037
+RESULT 3.0400390625
+
+### modelprove 4 3 3 3 3 7 1 -1 -1 1 1 -1 1 -1 1 1 -1 -1   (1.3 s)
+    MODEL level 2 g=(1,3,3,9) cols=(1,-1,-1,1) : PROVED rho <= 1.04296875 (float estimate 1.01289, retries 0) boxes 24150 leaves 12077 (shares 12077, nest 0) maxdepth 27 worst leaf 1.042967
+    MODEL level 2 g=(1,3,5,7) cols=(1,-1,1,-1) : PROVED rho <= 1.041015625 (float estimate 1.01086, retries 0) boxes 13396 leaves 6700 (shares 6700, nest 0) maxdepth 27 worst leaf 1.041015
+  MODEL level 1 g=(2,2,4,8) cols=(1,-1,-1,1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 554930 leaves 277467 (shares 277278, nest 189) maxdepth 28 worst leaf 2.030273
+    MODEL level 2 g=(3,3,5,5) cols=(1,1,-1,-1) : PROVED rho <= 0.5654296875 (float estimate 0.53522, retries 0) boxes 29452 leaves 14728 (shares 14728, nest 0) maxdepth 20 worst leaf 0.565429
+  MODEL level 1 g=(2,4,4,6) cols=(1,-1,1,-1)(1,1,-1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 5204 leaves 2604 (shares 2495, nest 109) maxdepth 28 worst leaf 2.030217
+MODEL level 0 g=(3,3,3,7) cols=(1,-1,-1,1)(1,-1,1,-1)(1,1,-1,-1) : PROVED rho <= 3.0400390625 (float estimate 3.00000, retries 0) boxes 10752 leaves 5378 (shares 4397, nest 981) maxdepth 28 worst leaf 3.040037
+RESULT 3.0400390625
+
+### modelprove 4 4 2 2 3 3 0 0 1 -1 0 1 -1 0 1 -1 -1 1 1 0 0 -1   (17.4 s)
+      MODEL level 3 g=(1,1,3,5) cols=(1,-1,-1,1) : PROVED rho <= 1.2978515625 (float estimate 1.26781, retries 0) boxes 174612 leaves 87308 (shares 87308, nest 0) maxdepth 25 worst leaf 1.297851
+      MODEL level 3 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+      MODEL level 3 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+    MODEL level 2 g=(1,2,2,5) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 25226 leaves 12615 (shares 12232, nest 383) maxdepth 27 worst leaf 2.030233
+      MODEL level 3 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+      MODEL level 3 g=(1,3,3,3) cols=(1,-1,-1,1) : PROVED rho <= 1.13671875 (float estimate 1.10634, retries 0) boxes 64220 leaves 32112 (shares 32112, nest 0) maxdepth 27 worst leaf 1.136718
+    MODEL level 2 g=(1,2,3,4) cols=(0,1,0,-1)(1,-1,-1,1) : PROVED rho <= 2.2763671875 (float estimate 2.24542, retries 0) boxes 643052 leaves 321528 (shares 321488, nest 40) maxdepth 27 worst leaf 2.276367
+      MODEL level 3 g=(3,5) cols=(1,-1) : PROVED rho <= 0.298828125 (float estimate 0.26795, retries 0) boxes 34 leaves 18 (shares 18, nest 0) maxdepth 5 worst leaf 0.297619
+    MODEL level 2 g=(1,1,4,4) cols=(0,0,1,-1)(1,-1,-1,1) : PROVED rho <= 2.02734375 (float estimate 1.99720, retries 0) boxes 1505948 leaves 752976 (shares 752881, nest 95) maxdepth 29 worst leaf 2.027344
+    MODEL level 2 g=(3,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 0.87109375 (float estimate 0.84040, retries 0) boxes 2245 leaves 1124 (shares 1124, nest 0) maxdepth 14 worst leaf 0.871074
+      MODEL level 3 g=(1,3) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 38 leaves 20 (shares 20, nest 0) maxdepth 8 worst leaf 1.021700
+    MODEL level 2 g=(1,2,3,4) cols=(0,1,0,-1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 21532 leaves 10768 (shares 10589, nest 179) maxdepth 27 worst leaf 2.030256
+    MODEL level 2 g=(1,2,5) cols=(0,1,-1)(1,-1,0) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 717 leaves 360 (shares 353, nest 7) maxdepth 17 worst leaf 2.029377
+  MODEL level 1 g=(1,2,3,4) cols=(0,0,1,-1)(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 44962 leaves 22483 (shares 21430, nest 1053) maxdepth 28 worst leaf 3.030267
+    MODEL level 2 g=(1,1,3,5) cols=(0,0,1,-1)(1,-1,0,0) : PROVED rho <= 1.302734375 (float estimate 1.27196, retries 0) boxes 908948 leaves 454476 (shares 452264, nest 2212) maxdepth 39 worst leaf 1.302734
+    MODEL level 2 g=(2,2,3,3) cols=(1,-1,0,0)(1,1,-1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 5792 leaves 2898 (shares 2764, nest 134) maxdepth 27 worst leaf 2.030257
+    MODEL level 2 g=(1,3,3,3) cols=(0,0,1,-1)(1,-1,0,0) : PROVED rho <= 1.3955078125 (float estimate 1.33367, retries 1) boxes 19808 leaves 9906 (shares 9448, nest 458) maxdepth 29 worst leaf 1.395461
+  MODEL level 1 g=(2,2,2,4) cols=(0,0,1,-1)(1,-1,0,0)(1,1,-1,-1) : PROVED rho <= 2.375 (float estimate 2.34407, retries 0) boxes 1063302 leaves 531653 (shares 528942, nest 2711) maxdepth 35 worst leaf 2.375000
+    MODEL level 2 g=(2,2,3,3) cols=(1,-1,-1,1)(1,-1,0,0) : PROVED rho <= 2.3642578125 (float estimate 2.33346, retries 0) boxes 575734 leaves 287869 (shares 287799, nest 70) maxdepth 27 worst leaf 2.364258
+    MODEL level 2 g=(1,3,4) cols=(0,1,-1)(1,0,-1) : PROVED rho <= 1.3642578125 (float estimate 1.33341, retries 0) boxes 5637 leaves 2820 (shares 2801, nest 19) maxdepth 20 worst leaf 1.364250
+    MODEL level 2 g=(1,2,3) cols=(0,1,-1)(1,-1,0) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 1197 leaves 600 (shares 589, nest 11) maxdepth 17 worst leaf 2.029929
+  MODEL level 1 g=(2,2,3,3) cols=(0,1,-1,0)(1,-1,-1,1)(1,0,-1,0) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 54468 leaves 27236 (shares 26296, nest 940) maxdepth 28 worst leaf 3.030272
+  MODEL level 1 g=(1,2,3,4) cols=(0,0,1,-1)(0,1,0,-1)(1,-1,0,0) : PROVED rho <= 2.3583984375 (float estimate 2.32758, retries 0) boxes 433114 leaves 216559 (shares 215924, nest 635) maxdepth 30 worst leaf 2.358398
+MODEL level 0 g=(2,2,3,3) cols=(0,0,1,-1)(0,1,-1,0)(1,-1,-1,1)(1,0,0,-1) : PROVED rho <= 3.345703125 (float estimate 3.30497, retries 0) boxes 2169650 leaves 1084827 (shares 1079261, nest 5566) maxdepth 32 worst leaf 3.345703
+RESULT 3.345703125
+
+### modelprove 4 4 2 2 4 4 0 0 2 -2 0 1 -1 0 1 -1 -1 1 1 0 0 -1   (26.1 s)
+      MODEL level 3 g=(1,1,3,7) cols=(1,-1,-1,1) : PROVED rho <= 1.26953125 (float estimate 1.23893, retries 0) boxes 148906 leaves 74455 (shares 74455, nest 0) maxdepth 25 worst leaf 1.269531
+      MODEL level 3 g=(3,3) cols=(1,-1) : PROVED rho <= 0.3642578125 (float estimate 0.33333, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 5 worst leaf 0.362606
+      MODEL level 3 g=(1,1) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 526 leaves 264 (shares 264, nest 0) maxdepth 8 worst leaf 1.015873
+    MODEL level 2 g=(1,2,2,7) cols=(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 18354 leaves 9179 (shares 8884, nest 295) maxdepth 27 worst leaf 2.030222
+      MODEL level 3 g=(4,4) cols=(2,-2) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 114 leaves 58 (shares 58, nest 0) maxdepth 7 worst leaf 1.025341
+      MODEL level 3 g=(2,6) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 46 leaves 24 (shares 24, nest 0) maxdepth 9 worst leaf 2.021567
+    MODEL level 2 g=(1,3,3,5) cols=(0,0,2,-2)(1,-1,-1,1) : PROVED rho <= 3.2421875 (float estimate 3.21143, retries 0) boxes 1124030 leaves 562017 (shares 561902, nest 115) maxdepth 30 worst leaf 3.242187
+      MODEL level 3 g=(4,6) cols=(2,-2) : PROVED rho <= 0.87109375 (float estimate 0.84041, retries 0) boxes 86 leaves 44 (shares 44, nest 0) maxdepth 7 worst leaf 0.870563
+    MODEL level 2 g=(1,1,5,5) cols=(0,0,2,-2)(1,-1,-1,1) : PROVED rho <= 2.8291015625 (float estimate 2.79901, retries 0) boxes 4244066 leaves 2122035 (shares 2121787, nest 248) maxdepth 30 worst leaf 2.829102
+    MODEL level 2 g=(3,4,5) cols=(0,2,-2)(1,0,-1) : PROVED rho <= 1.6142578125 (float estimate 1.58403, retries 0) boxes 5503 leaves 2753 (shares 2751, nest 2) maxdepth 16 worst leaf 1.614243
+      MODEL level 3 g=(3,7) cols=(1,-1) : PROVED rho <= 0.2705078125 (float estimate 0.24041, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 5 worst leaf 0.265496
+      MODEL level 3 g=(1,5) cols=(1,-1) : PROVED rho <= 1.0302734375 (float estimate 1.00000, retries 0) boxes 32 leaves 17 (shares 17, nest 0) maxdepth 8 worst leaf 1.016892
+    MODEL level 2 g=(1,2,3,6) cols=(0,1,0,-1)(1,-1,1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 17916 leaves 8960 (shares 8866, nest 94) maxdepth 27 worst leaf 2.030256
+    MODEL level 2 g=(1,3,6) cols=(0,2,-2)(1,-1,0) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 999 leaves 501 (shares 483, nest 18) maxdepth 18 worst leaf 3.029471
+  MODEL level 1 g=(1,2,4,5) cols=(0,0,2,-2)(0,1,-1,0)(1,-1,-1,1) : PROVED rho <= 4.0302734375 (float estimate 4.00000, retries 0) boxes 68984 leaves 34494 (shares 32736, nest 1758) maxdepth 30 worst leaf 4.030272
+    MODEL level 2 g=(1,1,3,7) cols=(0,0,1,-1)(1,-1,0,0) : PROVED rho <= 1.2744140625 (float estimate 1.24425, retries 0) boxes 745408 leaves 372706 (shares 370942, nest 1764) maxdepth 39 worst leaf 1.274414
+      MODEL level 3 g=(1,3,3,5) cols=(1,-1,1,-1) : PROVED rho <= 1.10546875 (float estimate 1.07508, retries 0) boxes 32620 leaves 16312 (shares 16312, nest 0) maxdepth 27 worst leaf 1.105469
+    MODEL level 2 g=(2,2,3,5) cols=(1,-1,0,0)(1,1,-1,-1) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 4016 leaves 2010 (shares 1884, nest 126) maxdepth 27 worst leaf 2.030250
+    MODEL level 2 g=(1,3,3,5) cols=(0,1,-1,0)(1,0,0,-1) : PROVED rho <= 1.39453125 (float estimate 1.33294, retries 1) boxes 11414 leaves 5709 (shares 5329, nest 380) maxdepth 28 worst leaf 1.394530
+  MODEL level 1 g=(2,2,2,6) cols=(0,0,1,-1)(1,-1,0,0)(1,1,-1,-1) : PROVED rho <= 2.373046875 (float estimate 2.34228, retries 0) boxes 930532 leaves 465268 (shares 462950, nest 2318) maxdepth 37 worst leaf 2.373047
+      MODEL level 3 g=(2,4) cols=(2,-2) : PROVED rho <= 2.0302734375 (float estimate 2.00000, retries 0) boxes 66 leaves 34 (shares 34, nest 0) maxdepth 9 worst leaf 2.025440
+    MODEL level 2 g=(1,3,4) cols=(0,2,-2)(1,-1,0) : PROVED rho <= 3.0302734375 (float estimate 3.00000, retries 0) boxes 1735 leaves 869 (shares 843, nest 26) maxdepth 18 worst leaf 3.030225
+    MODEL level 2 g=(2,3,5) cols=(0,1,-1)(2,0,-2) : PROVED rho <= 2.3642578125 (float estimate 2.33346, retries 0) boxes 8731 leaves 4367 (shares 4345, nest 22) maxdepth 20 worst leaf 2.364256
+    MODEL level 2 g=(3,3,3,3) cols=(0,0,2,-2)(1,-1,-1,1) : PROVED rho <= 3.373046875 (float estimate 3.34250, retries 0) boxes 1732228 leaves 866116 (shares 866066, nest 50) maxdepth 30 worst leaf 3.373047
+  MODEL level 1 g=(2,3,3,4) cols=(0,0,2,-2)(1,-1,-1,1)(1,0,0,-1) : PROVED rho <= 4.0302734375 (float estimate 4.00000, retries 0) boxes 159812 leaves 79908 (shares 78282, nest 1626) maxdepth 30 worst leaf 4.030273
+  MODEL level 1 g=(1,3,3,5) cols=(0,0,1,-1)(0,2,0,-2)(1,-1,0,0) : PROVED rho <= 3.3642578125 (float estimate 3.33338, retries 0) boxes 497140 leaves 248572 (shares 247968, nest 604) maxdepth 30 worst leaf 3.364258
+MODEL level 0 g=(2,2,4,4) cols=(0,0,2,-2)(0,1,-1,0)(1,-1,-1,1)(1,0,0,-1) : PROVED rho <= 4.353515625 (float estimate 4.31337, retries 0) boxes 3063978 leaves 1531991 (shares 1524454, nest 7537) maxdepth 30 worst leaf 4.353516
+RESULT 4.353515625
+

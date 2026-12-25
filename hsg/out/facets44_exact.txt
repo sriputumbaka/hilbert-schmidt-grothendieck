@@ -1,0 +1,22 @@
+vertices 128 inequalities 27968 equalities 0 seconds 247.9
+beta 1 facets in class 32 tight (s,t) pairs 128
+[[1 0 0 0]
+ [0 0 0 0]
+ [0 0 0 0]
+ [0 0 0 0]]
+beta 2 facets in class 288 tight (s,t) pairs 128
+[[ 1  1  0  0]
+ [ 1 -1  0  0]
+ [ 0  0  0  0]
+ [ 0  0  0  0]]
+beta 6 facets in class 18432 tight (s,t) pairs 48
+[[ 2  1  1  0]
+ [ 1 -1 -1  1]
+ [ 1 -1 -1 -1]
+ [ 0  1 -1  0]]
+beta 10 facets in class 9216 tight (s,t) pairs 32
+[[ 2  2  1  1]
+ [ 2 -1 -1 -2]
+ [ 1 -1 -2  2]
+ [ 1 -2  2  1]]
+total facets 27968 classes 4

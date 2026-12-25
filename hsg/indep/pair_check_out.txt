@@ -1,0 +1,2 @@
+M3 sup with 1/k only: 2.999999999979517   with min(1/k,exact): 2.334693184862319
+M4 sup with 1/k only: 2.9999999984957304   with min(1/k,exact): 2.3316142835007247

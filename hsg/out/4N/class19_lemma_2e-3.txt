@@ -1,0 +1,24 @@
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((-1, -1, 1, 1),): estimate 1.1123, PROVED rho <= 1.13 (114046 boxes)
+  model gamma=(1.0, 1.0, 3.0, 5.0) columns=((-1, 1, -1, 1),): estimate 1.2674, PROVED rho <= 1.28 (744246 boxes)
+  model gamma=(1.0, 1.0, 3.0, 5.0) columns=((-1, 1, 1, -1),): estimate 1.2675, PROVED rho <= 1.28 (744232 boxes)
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((1, -1, -1, 1),): estimate 1.1116, PROVED rho <= 1.13 (105982 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, -1, 1, 1), (-1, 1, 1, -1)): estimate 2.0000, PROVED rho <= 2.04 (768730 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, -1, 1, 1), (-1, 1, -1, 1)): estimate 2.0000, PROVED rho <= 2.04 (870756 boxes)
+tight faces 30 (all signs); model constants proved in 3s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 512, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 1024, examined 896, smallest width 1.00e+00
+  depth 4: open boxes 2048, examined 1920, smallest width 1.00e+00
+  depth 5: open boxes 3776, examined 3968, smallest width 5.00e-01
+  depth 6: open boxes 6720, examined 7744, smallest width 5.00e-01
+  depth 7: open boxes 9536, examined 14464, smallest width 5.00e-01
+  depth 8: open boxes 10368, examined 24000, smallest width 5.00e-01
+  depth 9: open boxes 9768, examined 34368, smallest width 2.50e-01
+  depth 10: open boxes 11640, examined 44136, smallest width 2.50e-01
+  depth 11: open boxes 11760, examined 55776, smallest width 2.50e-01
+  depth 12: open boxes 10152, examined 67536, smallest width 2.50e-01
+  depth 13: open boxes 5544, examined 77688, smallest width 1.25e-01
+  depth 14: open boxes 3944, examined 83232, smallest width 1.25e-01
+  depth 15: open boxes 1280, examined 87176, smallest width 1.25e-01
+  depth 16: open boxes 0, examined 88456, smallest width 1.25e-01
+PROVED (lemma2): G <= 10 for all angles and all sigma in [0, 0.002]; boxes examined 88456; split 44164, certified A 11900, FACE 7216, C1 0, FA 25176; smallest split width 0.125; 3s

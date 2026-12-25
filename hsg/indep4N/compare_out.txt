@@ -1,0 +1,33 @@
+author classes 26 mine 26 identical sets (cols,beta,orbit): True sum orbits 987
+class 0 cols [[0, 0, 1, -1]] beta 2 exact additive decomposition into trivial/CHSH: True terms 2
+     ('1', [[0], [0], [1], [0]])
+     ('1', [[0], [0], [0], [-1]])
+class 1 cols [[1, -1, -1, -1]] beta 4 exact additive decomposition into trivial/CHSH: True terms 4
+     ('1', [[1], [0], [0], [0]])
+     ('1', [[0], [-1], [0], [0]])
+     ('1', [[0], [0], [-1], [0]])
+     ('1', [[0], [0], [0], [-1]])
+class 2 cols [[0, 0, 1, -1], [0, 0, 1, 1]] beta 2 exact additive decomposition into trivial/CHSH: True terms 1
+     ('1', [[0, 0], [0, 0], [1, 1], [-1, 1]])
+class 3 cols [[0, 0, 1, -1], [1, -1, -1, -1]] beta 4 exact additive decomposition into trivial/CHSH: True terms 4
+     ('1/2', [[1, 1], [1, -1], [0, 0], [0, 0]])
+     ('1/2', [[-1, 1], [0, 0], [0, 0], [-1, -1]])
+     ('1/2', [[0, 0], [-1, -1], [1, -1], [0, 0]])
+     ('1/2', [[0, 0], [0, 0], [1, -1], [-1, -1]])
+class 4 cols [[1, -1, -1, -1], [1, -1, -1, 1]] beta 6 exact additive decomposition into trivial/CHSH: True terms 3
+     ('1', [[1, 1], [0, 0], [-1, 1], [0, 0]])
+     ('1', [[0, 0], [-1, -1], [1, -1], [0, 0]])
+     ('1', [[0, 0], [0, 0], [-1, -1], [-1, 1]])
+class 5 cols [[1, -1, -1, -1], [1, -1, 1, 1]] beta 4 exact additive decomposition into trivial/CHSH: True terms 2
+     ('1', [[1, 1], [0, 0], [-1, 1], [0, 0]])
+     ('1', [[0, 0], [-1, -1], [0, 0], [-1, 1]])
+class 6 cols [[0, 0, 1, -1], [0, 1, -1, 0], [0, 1, 0, -1]] beta 4 exact additive decomposition into trivial/CHSH: True terms 2
+     ('1', [[0, 0, 0], [1, 1, 0], [1, -1, 0], [0, 0, 0]])
+     ('1', [[0, 0, 0], [-1, 0, 1], [0, 0, 0], [-1, 0, -1]])
+class 7 cols [[0, 0, 1, -1], [1, -1, -1, -1], [1, 1, 0, 0]] beta 4 exact additive decomposition into trivial/CHSH: True terms 2
+     ('1', [[0, 1, 1], [0, -1, 1], [0, 0, 0], [0, 0, 0]])
+     ('1', [[0, 0, 0], [0, 0, 0], [1, -1, 0], [-1, -1, 0]])
+class 8 cols [[0, 0, 2, -2], [1, -1, -1, -1], [1, 1, -1, -1]] beta 6 exact additive decomposition into trivial/CHSH: True terms 3
+     ('1', [[0, 1, 1], [0, -1, 1], [0, 0, 0], [0, 0, 0]])
+     ('1', [[0, 0, 0], [0, 0, 0], [1, -1, 0], [-1, -1, 0]])
+     ('1', [[0, 0, 0], [0, 0, 0], [1, 0, -1], [-1, 0, -1]])

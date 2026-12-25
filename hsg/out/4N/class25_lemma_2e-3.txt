@@ -1,0 +1,24 @@
+  model gamma=(1.0, 3.0, 3.0, 5.0) columns=((-1, 1, 1, -1),): estimate 1.0492, PROVED rho <= 1.06 (149652 boxes)
+  model gamma=(1.0, 3.0, 3.0, 5.0) columns=((1, -1, -1, 1),): estimate 1.0492, PROVED rho <= 1.06 (149652 boxes)
+  model gamma=(2.0, 2.0, 4.0, 4.0) columns=((-1, 1, -1, 1), (1, -1, -1, 1)): estimate 2.0000, PROVED rho <= 2.01 (6354140 boxes)
+  model gamma=(2.0, 2.0, 4.0, 4.0) columns=((-1, 1, -1, 1), (-1, 1, 1, -1)): estimate 2.0000, PROVED rho <= 2.01 (6354140 boxes)
+  model gamma=(3.0, 3.0, 3.0, 3.0) columns=((-1, -1, 1, 1), (-1, 1, -1, 1), (1, -1, -1, 1)): estimate 2.9999, PROVED rho <= 3.04 (23828 boxes)
+tight faces 48 (all signs); model constants proved in 13s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 512, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 1024, examined 896, smallest width 1.00e+00
+  depth 4: open boxes 2048, examined 1920, smallest width 1.00e+00
+  depth 5: open boxes 4096, examined 3968, smallest width 5.00e-01
+  depth 6: open boxes 8192, examined 8064, smallest width 5.00e-01
+  depth 7: open boxes 15616, examined 16256, smallest width 5.00e-01
+  depth 8: open boxes 29888, examined 31872, smallest width 5.00e-01
+  depth 9: open boxes 36864, examined 61760, smallest width 2.50e-01
+  depth 10: open boxes 38176, examined 98624, smallest width 2.50e-01
+  depth 11: open boxes 36480, examined 136800, smallest width 2.50e-01
+  depth 12: open boxes 39328, examined 173280, smallest width 2.50e-01
+  depth 13: open boxes 25120, examined 212608, smallest width 1.25e-01
+  depth 14: open boxes 29504, examined 237728, smallest width 1.25e-01
+  depth 15: open boxes 15584, examined 267232, smallest width 1.25e-01
+  depth 16: open boxes 2624, examined 282816, smallest width 1.25e-01
+  depth 17: open boxes 0, examined 285440, smallest width 1.25e-01
+PROVED (lemma2): G <= 12 for all angles and all sigma in [0, 0.002]; boxes examined 285440; split 142656, certified A 27104, FACE 21072, C1 0, FA 94608; smallest split width 0.125; 14s

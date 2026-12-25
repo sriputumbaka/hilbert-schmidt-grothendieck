@@ -1,0 +1,13 @@
+irreducibility: maximum of <M,Z> over R(CHSH + trivial + the other eleven hard classes)
+  class 14: 7.0000 / beta 6  ->  IRREDUCIBLE (not implied by the others)
+  class 15: 9.0000 / beta 8  ->  IRREDUCIBLE (not implied by the others)
+  class 16: 8.0000 / beta 8  ->  implied by the others
+  class 17: 14.0000 / beta 14  ->  implied by the others
+  class 18: 12.0000 / beta 12  ->  implied by the others
+  class 19: 10.0000 / beta 10  ->  implied by the others
+  class 20: 10.0000 / beta 10  ->  implied by the others
+  class 21: 8.6667 / beta 8  ->  IRREDUCIBLE (not implied by the others)
+  class 22: 12.0000 / beta 12  ->  implied by the others
+  class 23: 16.0000 / beta 16  ->  implied by the others
+  class 24: 10.6667 / beta 10  ->  IRREDUCIBLE (not implied by the others)
+  class 25: 12.8000 / beta 12  ->  IRREDUCIBLE (not implied by the others)

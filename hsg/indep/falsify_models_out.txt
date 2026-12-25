@@ -1,0 +1,4 @@
+M1: samples 30000000, violations(rel>1e-13) 0, max (lhs-rhs)/rhs -5.719e-02, max sampled 2(lhs-a)/sigma 0.33333 (rho proved 0.375)
+M2: samples 30000000, violations(rel>1e-13) 0, max (lhs-rhs)/rhs -7.034e-13, max sampled 2(lhs-a)/sigma 1.99995 (rho proved 2.0625)
+M3: samples 30000000, violations(rel>1e-13) 0, max (lhs-rhs)/rhs -2.220e-14, max sampled 2(lhs-a)/sigma 2.33330 (rho proved 2.375)
+M4: samples 30000000, violations(rel>1e-13) 0, max (lhs-rhs)/rhs -2.190e-13, max sampled 2(lhs-a)/sigma 2.33281 (rho proved 2.375)

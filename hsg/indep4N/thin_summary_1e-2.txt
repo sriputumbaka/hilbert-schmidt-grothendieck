@@ -1,0 +1,17 @@
+class 09 sigma1=1e-2 : PROVED  charts 8 boxes 12756 split 6374 A 2826 FACE 1036 FA 2520 C1 0 stuck 0  wall 0s
+class 10 sigma1=1e-2 : PROVED  charts 8 boxes 31952 split 15972 A 2118 FACE 6446 FA 7392 C1 24 stuck 0  wall 0s
+class 11 sigma1=1e-2 : PROVED  charts 8 boxes 4500 split 2246 A 790 FACE 532 FA 932 C1 0 stuck 0  wall 0s
+class 12 sigma1=1e-2 : PROVED  charts 8 boxes 7314 split 3653 A 1407 FACE 680 FA 1574 C1 0 stuck 0  wall 0s
+class 13 sigma1=1e-2 : PROVED  charts 8 boxes 10500 split 5246 A 2202 FACE 940 FA 2112 C1 0 stuck 0  wall 0s
+class 14 sigma1=1e-2 : NOT PROVED  charts 18 boxes 70874312 split 35437152 A 16335754 FACE 1736198 FA 1463424 C1 15899704 stuck 2080  wall 37s
+class 15 sigma1=1e-2 : PROVED  charts 8 boxes 646632 split 323312 A 15904 FACE 157808 FA 149608 C1 0 stuck 0  wall 0s
+class 16 sigma1=1e-2 : NOT PROVED  charts 18 boxes 12201294 split 6100643 A 4196277 FACE 944190 FA 358725 C1 599392 stuck 2067  wall 11s
+class 17 sigma1=1e-2 : PROVED  charts 8 boxes 151308 split 75650 A 17924 FACE 20608 FA 37126 C1 0 stuck 0  wall 0s
+class 18 sigma1=1e-2 : PROVED  charts 8 boxes 125340 split 62666 A 14576 FACE 14488 FA 33610 C1 0 stuck 0  wall 0s
+class 19 sigma1=1e-2 : PROVED  charts 8 boxes 70168 split 35080 A 14064 FACE 5716 FA 15308 C1 0 stuck 0  wall 0s
+class 20 sigma1=1e-2 : PROVED  charts 8 boxes 105280 split 52636 A 11410 FACE 12586 FA 28648 C1 0 stuck 0  wall 0s
+class 21 sigma1=1e-2 : PROVED  charts 8 boxes 114888 split 57440 A 10028 FACE 16678 FA 30742 C1 0 stuck 0  wall 0s
+class 22 sigma1=1e-2 : PROVED  charts 8 boxes 215260 split 107626 A 17450 FACE 32974 FA 57210 C1 0 stuck 0  wall 1s
+class 23 sigma1=1e-2 : PROVED  charts 8 boxes 104940 split 52466 A 18276 FACE 9594 FA 24604 C1 0 stuck 0  wall 0s
+class 24 sigma1=1e-2 : PROVED  charts 8 boxes 323156 split 161574 A 17668 FACE 56052 FA 87862 C1 0 stuck 0  wall 0s
+class 25 sigma1=1e-2 : PROVED  charts 8 boxes 191320 split 95656 A 33280 FACE 19824 FA 42560 C1 0 stuck 0  wall 0s

@@ -1,0 +1,11 @@
+base images: {'trivial': 5, 'CHSH': 10, 'A14': 80, 'A15': 60, 'A21': 40, 'A24': 120, 'A25': 5}
+  tested 20: not implied so far 19  [30s]
+  tested 40: not implied so far 38  [66s]
+  tested 60: not implied so far 56  [104s]
+  tested 80: not implied so far 74  [131s]
+  tested 100: not implied so far 92  [161s]
+  tested 120: not implied so far 111  [184s]
+  tested 140: not implied so far 129  [217s]
+sampled classes tested 150; implied by CHSH + the five 4-row atoms: 12; NOT implied: 138
+ratio (LP value / beta) of the non-implied ones: max 1.1270, median 1.0833
+  hypothetical atom added: sample 2015 (5 columns, beta 10); still not implied: 137  [539s]

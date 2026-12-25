@@ -1,0 +1,27 @@
+class  0 cols 1 beta  2: CHSH-relaxation maximum 2.000000  ->  DECOMPOSABLE (exactly verified)
+class  1 cols 1 beta  4: CHSH-relaxation maximum 4.000000  ->  DECOMPOSABLE (exactly verified)
+class  2 cols 2 beta  2: CHSH-relaxation maximum 2.000000  ->  DECOMPOSABLE (exactly verified)
+class  3 cols 2 beta  4: CHSH-relaxation maximum 4.000000  ->  DECOMPOSABLE (exactly verified)
+class  4 cols 2 beta  6: CHSH-relaxation maximum 6.000000  ->  DECOMPOSABLE (exactly verified)
+class  5 cols 2 beta  4: CHSH-relaxation maximum 4.000000  ->  DECOMPOSABLE (exactly verified)
+class  6 cols 3 beta  4: CHSH-relaxation maximum 4.000000  ->  DECOMPOSABLE (exactly verified)
+class  7 cols 3 beta  4: CHSH-relaxation maximum 4.000000  ->  DECOMPOSABLE (exactly verified)
+class  8 cols 3 beta  6: CHSH-relaxation maximum 6.000000  ->  DECOMPOSABLE (exactly verified)
+class  9 cols 4 beta  8: CHSH-relaxation maximum 8.000000  ->  DECOMPOSABLE (exactly verified)
+class 10 cols 4 beta  6: CHSH-relaxation maximum 6.000000  ->  DECOMPOSABLE (exactly verified)
+class 11 cols 4 beta  6: CHSH-relaxation maximum 6.000000  ->  DECOMPOSABLE (exactly verified)
+class 12 cols 4 beta  8: CHSH-relaxation maximum 8.000000  ->  DECOMPOSABLE (exactly verified)
+class 13 cols 4 beta 10: CHSH-relaxation maximum 10.000000  ->  DECOMPOSABLE (exactly verified)
+class 14 cols 5 beta  6: CHSH-relaxation maximum 7.333333  ->  NOT implied by CHSH
+class 15 cols 5 beta  8: CHSH-relaxation maximum 10.000000  ->  NOT implied by CHSH
+class 16 cols 6 beta  8: CHSH-relaxation maximum 9.333333  ->  NOT implied by CHSH
+class 17 cols 6 beta 14: CHSH-relaxation maximum 16.000000  ->  NOT implied by CHSH
+class 18 cols 6 beta 12: CHSH-relaxation maximum 14.000000  ->  NOT implied by CHSH
+class 19 cols 6 beta 10: CHSH-relaxation maximum 12.000000  ->  NOT implied by CHSH
+class 20 cols 7 beta 10: CHSH-relaxation maximum 11.333333  ->  NOT implied by CHSH
+class 21 cols 7 beta  8: CHSH-relaxation maximum 9.333333  ->  NOT implied by CHSH
+class 22 cols 7 beta 12: CHSH-relaxation maximum 14.000000  ->  NOT implied by CHSH
+class 23 cols 7 beta 16: CHSH-relaxation maximum 20.000000  ->  NOT implied by CHSH
+class 24 cols 8 beta 10: CHSH-relaxation maximum 12.000000  ->  NOT implied by CHSH
+class 25 cols 8 beta 12: CHSH-relaxation maximum 16.000000  ->  NOT implied by CHSH
+not implied by CHSH: [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]

@@ -1,0 +1,12 @@
+PROVED: G <= 10 for all angles and all tau in [0.5, 0.99990000000000001] (sigma0 = 0.0001).  boxes examined 79788, leaves 40918, smallest split width 0.000244, largest leaf bound 9.999999782810308
+real 0.61
+PROVED: G <= 10 for all angles and all tau in [0.5, 0.99999899999999997] (sigma0 = 1e-06).  boxes examined 240392, leaves 121220, smallest split width 1.91e-06, largest leaf bound 9.9999999989251798
+real 1.81
+PROVED: G <= 10 for all angles and all tau in [0.5, 0.99999998999999995] (sigma0 = 1e-08).  boxes examined 766040, leaves 384044, smallest split width 7.45e-09, largest leaf bound 9.9999999999792877
+real 6.42
+PROVED: G <= 10 for all angles and all tau in [0.5, 0.99999999989999999] (sigma0 = 1e-10).  boxes examined 2606400, leaves 1304224, smallest split width 1.16e-10, largest leaf bound 9.9999999999999893
+real 21.78
+PROVED: G <= 6 for all angles and all tau in [0.5, 0.99990000000000001] (sigma0 = 0.0001).  boxes examined 16941096, leaves 8471572, smallest split width 0.000122, largest leaf bound 5.9999999999639027
+real 122.98
+PROVED: G <= 6 for all angles and all tau in [0.5, 0.99999000000000005] (sigma0 = 1e-05).  boxes examined 157338888, leaves 78670468, smallest split width 1.53e-05, largest leaf bound 5.9999999999992815
+real 1404.24

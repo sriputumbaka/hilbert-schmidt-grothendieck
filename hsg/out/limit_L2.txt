@@ -1,0 +1,20 @@
+edge eps (1, -1, -1, 1) free x 4 min L = 0.33333334 alpha = [-4.12071876e+03  3.33520000e-01 -3.33130000e-01] phi = 89.999 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 1.542164, 1.053403
+edge eps (1, -1, 1, -1) free x 3 min L = 1.00000025 alpha = [0.      0.      3.13303] phi = 179.919 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736134, 1.535866
+edge eps (1, -1, 1, 1) free x 3 min L = 1.00000025 alpha = [ 0.       0.      -0.59337] phi = 179.919 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736488, 1.535839
+edge eps (1, -1, 1, 1) free x 4 min L = 2.00000000 alpha = [ 0.     -0.     -2.3856] phi = 171.767 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 1.686717, 1.967079
+edge eps (1, 1, -1, -1) free x 2 min L = 1.00000025 alpha = [ 0.       0.      -0.58589] phi = 180.081 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736496, 1.535858
+edge eps (1, 1, -1, 1) free x 2 min L = 1.00000025 alpha = [ 0.      -0.      -2.39096] phi = 179.919 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736310, 1.535886
+edge eps (1, 1, -1, 1) free x 4 min L = 2.00000000 alpha = [ 0.      -1.16578  0.     ] phi = 9.600 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.139662, 2.013818
+edge eps (1, 1, 1, -1) free x 2 min L = 1.00000025 alpha = [0. 0. 0.] phi = 0.081 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736482, 1.535785
+edge eps (1, 1, 1, -1) free x 3 min L = 1.00000025 alpha = [-0. -0. -0.] phi = 0.081 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736492, 1.535827
+edge eps (1, 1, 1, 1) free x 2 min L = 1.00000025 alpha = [-1.e-05  1.e-05  0.e+00] phi = 0.081 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736502, 1.535848
+edge eps (1, 1, 1, 1) free x 3 min L = 1.00000025 alpha = [-0.  0.  0.] phi = 359.919 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.736502, 1.535844
+edge eps (1, 1, 1, 1) free x 4 min L = 1.66666667 alpha = [-6.76855 -0.33333  0.33333] phi = 238.867 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 1.743340, 1.674798
+beta=6: tight edges (eps_1=+1) 12, min L over edges = 0.33333334, predicted slope in (1-k) = 0.166667
+edge eps (1, -1, -1, 1) free x 4 min L = 3.00000000 alpha = [-0.  0.  0.] phi = 90.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 3.000056, 3.000001
+edge eps (1, -1, 1, 1) free x 3 min L = 3.00000000 alpha = [-0.  0. -0.] phi = 90.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 3.000056, 3.000001
+edge eps (1, 1, -1, 1) free x 4 min L = 2.66666667 alpha = [-0. -0. -0.] phi = 90.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.666726, 2.666667
+edge eps (1, 1, 1, -1) free x 2 min L = 2.66666667 alpha = [0. 0. 0.] phi = 90.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.666726, 2.666667
+edge eps (1, 1, 1, -1) free x 3 min L = 2.66666667 alpha = [ 0.  0. -0.] phi = 90.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 2.666726, 2.666667
+edge eps (1, 1, 1, 1) free x 2 min L = 3.00000000 alpha = [-0. -0.  0.] phi = 270.000 deg; direct (beta-G)/s^2 at s=1e-2, 1e-3: 3.000056, 3.000001
+beta=10: tight edges (eps_1=+1) 6, min L over edges = 2.66666667, predicted slope in (1-k) = 1.333333

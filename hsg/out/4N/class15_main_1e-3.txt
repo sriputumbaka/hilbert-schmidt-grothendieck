@@ -1,0 +1,1 @@
+PROVED: G <= 8 for all angles and all tau in [0.5, 0.999] (sigma0 = 0.001).  boxes examined 919856, leaves 460952, smallest split width 0.00195, largest leaf bound 7.9999999969502982

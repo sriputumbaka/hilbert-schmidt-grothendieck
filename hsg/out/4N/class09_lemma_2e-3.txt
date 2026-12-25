@@ -1,0 +1,28 @@
+  model gamma=(3.0, 3.0) columns=((-1, 1),): estimate 0.3333, PROVED rho <= 0.38 (42 boxes)
+  model gamma=(1.0, 3.0) columns=((1, -1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(1.0, 1.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.02 (526 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((-1, 1, 0), (0, -1, 1)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, 1, -1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, -1, 1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((-1, 1, 0), (0, 1, -1)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 3.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(2.0, 2.0, 2.0) columns=((-1, 0, 1), (-1, 1, 0), (0, 1, -1)): estimate 2.4010, PROVED rho <= 2.45 (28107 boxes)
+tight faces 14 (all signs); model constants proved in 1s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 512, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 928, examined 896, smallest width 1.00e+00
+  depth 4: open boxes 1392, examined 1824, smallest width 1.00e+00
+  depth 5: open boxes 1004, examined 3216, smallest width 5.00e-01
+  depth 6: open boxes 1136, examined 4220, smallest width 5.00e-01
+  depth 7: open boxes 1216, examined 5356, smallest width 5.00e-01
+  depth 8: open boxes 1220, examined 6572, smallest width 5.00e-01
+  depth 9: open boxes 1016, examined 7792, smallest width 2.50e-01
+  depth 10: open boxes 1340, examined 8808, smallest width 2.50e-01
+  depth 11: open boxes 1172, examined 10148, smallest width 2.50e-01
+  depth 12: open boxes 608, examined 11320, smallest width 2.50e-01
+  depth 13: open boxes 216, examined 11928, smallest width 1.25e-01
+  depth 14: open boxes 300, examined 12144, smallest width 1.25e-01
+  depth 15: open boxes 128, examined 12444, smallest width 1.25e-01
+  depth 16: open boxes 16, examined 12572, smallest width 1.25e-01
+  depth 17: open boxes 0, examined 12588, smallest width 1.25e-01
+PROVED (lemma2): G <= 8 for all angles and all sigma in [0, 0.002]; boxes examined 12588; split 6230, certified A 3568, FACE 996, C1 8, FA 1786; smallest split width 0.125; 1s

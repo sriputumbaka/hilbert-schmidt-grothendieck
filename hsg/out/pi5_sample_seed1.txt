@@ -1,0 +1,11 @@
+  samples 600: classes found 386  (not exact vertices: 0)  49s
+  samples 1200: classes found 728  (not exact vertices: 3)  97s
+  samples 1800: classes found 1090  (not exact vertices: 4)  140s
+  samples 2400: classes found 1428  (not exact vertices: 4)  189s
+  samples 3000: classes found 1755  (not exact vertices: 6)  243s
+  samples 3600: classes found 2098  (not exact vertices: 13)  290s
+  samples 4200: classes found 2425  (not exact vertices: 16)  329s
+  samples 4800: classes found 2756  (not exact vertices: 22)  371s
+  samples 5400: classes found 3098  (not exact vertices: 24)  416s
+  samples 6000: classes found 3419  (not exact vertices: 25)  459s
+n=5: rays 140; samples 6000; distinct classes found 3419 (seen once: 3258); by number of columns {1: 3, 2: 21, 3: 99, 4: 124, 5: 104, 6: 153, 7: 163, 8: 221, 9: 271, 10: 259, 11: 251, 12: 269, 13: 310, 14: 351, 15: 377, 16: 443}

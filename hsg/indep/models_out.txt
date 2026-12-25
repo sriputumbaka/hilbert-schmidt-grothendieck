@@ -1,0 +1,5 @@
+M1 single g=(3,3) m=(-1,1): PROVED rho <= 0.375 ; boxes examined 34, leaves 18, max depth 5, largest leaf bound 0.3690201357
+M2 single g=(3,1,1,1) m=(1,1,-1,-1): PROVED rho <= 2.0625 ; boxes examined 11510, leaves 5757, max depth 24, largest leaf bound 2.062481469
+M3 pair g=(2,2,2) m=(2,-1,-1)+(0,1,-1): PROVED rho <= 2.375 ; boxes examined 6127, leaves 3065, max depth 20, largest leaf bound 2.37497211
+M4 pair g=(1,2,2,1) m=(1,-1,-1,1)+(0,-1,1,0): PROVED rho <= 2.375 ; boxes examined 390546, leaves 195275, max depth 30, largest leaf bound 2.374999792
+nice ./models  2.39s user 0.01s system 86% cpu 2.786 total

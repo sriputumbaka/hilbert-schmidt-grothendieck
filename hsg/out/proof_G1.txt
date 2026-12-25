@@ -1,0 +1,2 @@
+PROVED: G <= 10 for all angles and all tau in [0.5, 0.99999899999999997] (sigma0 = 1e-06).  boxes examined 240392, leaves 121220, smallest split width 1.91e-06, largest leaf bound 9.9999999989251798
+PROVED: G <= 10 for all angles and all sigma in [0, 0.0001].  boxes: split 1329130, certified A 901664, B 169102, C 51040, C' 209372; smallest split width 0.0156

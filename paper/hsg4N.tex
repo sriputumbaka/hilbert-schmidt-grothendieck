@@ -1,0 +1,614 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\emergencystretch=2em
+\raggedbottom
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\sig}{\operatorname{sig}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Tr}{\operatorname{Tr}}
+
+\title[The Hilbert--Schmidt Grothendieck inequality for four settings]{The Hilbert--Schmidt Grothendieck inequality with constant one when one party has at most four settings}
+\author{Srikanth Putumbaka}
+\thanks{ORCID: \href{https://orcid.org/0009-0006-0069-2344}{0009-0006-0069-2344}.}
+\subjclass[2020]{Primary 46B28; Secondary 47B10, 81P40, 52B12, 65G30}
+\keywords{Grothendieck inequality, Hilbert--Schmidt norm, Bell inequalities, local hidden variable models, correlation polytope, computer-assisted proof, interval arithmetic}
+\date{25 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+For a real $n\times m$ matrix $M$ let $\beta(M)=\max_{s,t}s^{\T}Mt$ over sign vectors. S.~Wu recently asked whether
+$\norm{\sum_{x,y}M_{xy}u_xv_y^{\T}}_F\le\beta(M)$ for all unit vectors $u_x,v_y$, proved it when $\min(n,m)\le 3$, and
+proved it in general with the constant $\sqrt{\pi/2}$. We prove the inequality with constant one whenever $\min(n,m)\le 4$.
+Equivalently, for every real matrix $W$ with $\norm{W}_F\le 1$ the correlations $u_x^{\T}Wv_y$ admit a local hidden variable model
+whenever one party has at most four settings. The proof is computer assisted. A rank argument makes one party's vectors planar;
+a polyhedral argument reduces all $4\times N$ matrices to $26$ explicit matrices with at most eight columns; fourteen of these are sums of
+CHSH and trivial terms, seven more follow from five of the remaining twelve, together with CHSH, by the triangle inequality, and for these five (in fact for all twelve) the inequality is a statement about a function of five real variables which
+we prove by interval-arithmetic branch and bound. Away from rank-one $W$ this uses a convexity device; near rank-one $W$, where
+the inequality degenerates to equality on whole faces of a cube, it uses exact ``face certificates'' and a recursively proved family
+of homogeneous model inequalities. The interval computations were each carried out by two or more independently written programs, and the finite reduction was recomputed in exact arithmetic.
+We also record that a known positive-type argument (cf.\ Bri\"et, de Oliveira Filho and Vallentin) gives the constant $\pi/(2\sqrt2)$ when $\min(n,m)\le5$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The inequality}
+Let $M\in\R^{n\times m}$ and
+\[
+ \beta(M)=\max_{s\in\{\pm1\}^n,\ t\in\{\pm1\}^m}s^{\T}Mt=\max_{s\in\{\pm1\}^n}\norm{M^{\T}s}_1 .
+\]
+For unit vectors $u_1,\dots,u_n$, $v_1,\dots,v_m$ in some $\R^d$ put $T=\sum_{x,y}M_{xy}u_xv_y^{\T}\in\R^{d\times d}$. Grothendieck's
+inequality bounds the trace of $T$ by $K_G\beta(M)$, and the operator norm of $T$ is trivially at most $\beta(M)$.
+Wu~\cite{Wu} asked for the Hilbert--Schmidt norm:
+\begin{equation}\label{eq:S}
+ \Bigl\lVert\sum_{x,y}M_{xy}u_xv_y^{\T}\Bigr\rVert_F\ \le\ \beta(M)\qquad\text{for all unit vectors }u_x,v_y. \tag{S}
+\end{equation}
+In \cite[Proposition~2 and Eq.~(21) of version~2; Eq.~(20) in version~1]{Wu} it is shown that \eqref{eq:S} holds with $\beta$ replaced by $\sqrt{\pi/2}\,\beta$, that it holds when
+$\min(n,m)\le3$, that it would imply $K_G(r)\le\sqrt r$ for the real Grothendieck constant of order $r$ (in particular Krivine's
+$K_G(2)\le\sqrt2$ \cite{Krivine}), and that for vectors in the plane it is equivalent to a locality statement for two-qubit states.
+The proof for $\min(n,m)\le3$ uses the theorem of Barahona and Mahjoub~\cite{BM} that the correlation polytope then has only trivial and CHSH facets.
+For isotropic correlations in the plane the locality statement is the theorem of Ac\'in, Gisin and Toner~\cite{AGT}, which rests on $K_G(2)=\sqrt2$.
+The case $n,m\ge4$ is stated in \cite{Wu} to be open.
+
+\subsection{Results}
+\begin{theorem}\label{thm:main}
+If $\min(n,m)\le4$ then \eqref{eq:S} holds for every real $n\times m$ matrix $M$ and all unit vectors $u_x,v_y$ in any dimension.
+\end{theorem}
+
+Since $Z$ lies in the local correlation polytope $\mathcal L_{n,m}=\conv\{st^{\T}\}$ if and only if $\ip MZ\le\beta(M)$ for all $M$, and
+$\sum_{xy}M_{xy}u_x^{\T}Wv_y=\ip TW\le\norm T_F\norm W_F$, Theorem~\ref{thm:main} implies the following corollary; conversely, given $u_x,v_y$ with $T\ne0$, the corollary applied to $W=T/\norm T_F$ gives \eqref{eq:S}.
+
+\begin{corollary}\label{cor:local}
+Let $W$ be a real $d\times d$ matrix with $\norm W_F\le1$ and let $u_1,\dots,u_n,v_1,\dots,v_m$ be unit vectors in $\R^d$. If $\min(n,m)\le4$
+then the matrix $Z_{xy}=u_x^{\T}Wv_y$ is a local correlation matrix, i.e.\ $Z\in\conv\{st^{\T}:s\in\{\pm1\}^n,t\in\{\pm1\}^m\}$.
+In particular, for $c_1^2+c_2^2\le1$ the correlations $c_1\cos\phi_x\cos\theta_y+c_2\sin\phi_x\sin\theta_y$ are local whenever one party
+has at most four directions.
+\end{corollary}
+
+The proof of Theorem~\ref{thm:main} is computer assisted; its logical structure is as follows.
+\begin{enumerate}
+\item (Section~\ref{sec:red}) By transposition and padding we may take $n=4$ and $m=N$ arbitrary. A rank argument (Lemma~\ref{lem:rank}) makes the
+ $u_x$ planar, and eliminating the $v_y$ reduces \eqref{eq:S} to the inequality $G_M(a,\tau)\le\beta(M)$ for an explicit function of four
+ angles $a$ and one parameter $\tau\in[0,1]$ (Lemma~\ref{lem:bob}).
+\item (Section~\ref{sec:rays}) For fixed $(a,\tau)$ the function $M\mapsto G_M$ is a sum of a seminorm over the columns of $M$, while each function $m\mapsto\abs{\ip sm}$ is
+ linear on the closed chambers of a hyperplane arrangement in $\R^4$. This reduces all $4\times N$ matrices to the matrices whose columns are multiples of
+ $20$ fixed vectors, and then to the $987$ nonzero vertices of a polytope, which form $26$ classes under symmetry (Proposition~\ref{prop:rays}, Table~\ref{tab:classes}).
+\item (Section~\ref{sec:small}) Fourteen classes are nonnegative combinations of CHSH and trivial matrices with additive $\beta$, and follow from an identity.
+\item (Section~\ref{sec:atoms}) Seven of the remaining twelve classes follow from the other five and CHSH by the triangle inequality, with exact certificates.
+\item (Sections~\ref{sec:main}--\ref{sec:comp}) For the remaining classes (we treat all twelve), $G_M\le\beta(M)$ is proved by rigorous interval arithmetic in two overlapping regions:
+ $\tau\in[\tfrac12,1-10^{-3}]$ (Section~\ref{sec:main}) and $1-\tau\in[0,2\cdot10^{-3}]$ (Section~\ref{sec:thin}); $\tau<\tfrac12$ follows by symmetry.
+\end{enumerate}
+The second region is the delicate one: at $\tau=1$ the inequality becomes $\norm{M^{\T}X}_1\le\beta$ on the cube, with equality on a union of faces of
+dimension up to two, so no numerical margin exists near these faces. Section~\ref{sec:thin} replaces the margin by exact identities.
+
+We also record a simple consequence of known results, with a weaker constant but for five settings.
+
+\begin{proposition}\label{prop:G}
+If the vectors $u_x$ lie in $\R^r$ then \eqref{eq:S} holds with $\beta$ replaced by $\sqrt{k_r}\,\beta$, where
+$k_r=\frac{\pi}{r}\bigl(\Gamma(\tfrac{r+1}2)/\Gamma(\tfrac r2)\bigr)^2$; thus $\sqrt{k_2}=\pi/(2\sqrt2)\approx1.1107$, $\sqrt{k_3}=2/\sqrt3$, and $k_r\uparrow\pi/2$.
+Consequently \eqref{eq:S} holds with constant $\pi/(2\sqrt2)$ when $\min(n,m)\le5$ and with constant $2/\sqrt3$ when $\min(n,m)\le9$.
+\end{proposition}
+The inequality behind Proposition~\ref{prop:G} is Lemma~1 of Bri\"et, de Oliveira Filho and Vallentin~\cite{BOV}, in the form used in their proof of Theorem~3 (a self-contained proof is given in Section~\ref{sec:G}); we have not found its application to
+\eqref{eq:S}, combined with the rank bound for extreme correlation matrices, in the literature. See Section~\ref{sec:G}.
+
+\subsection{Nature of the proof}
+The proof depends on (i) the theorem of Li--Tam and Grone--Pierce--Watkins on the rank of extreme correlation matrices, which we cite;
+(ii) the mathematical arguments of Sections~\ref{sec:red}--\ref{sec:thin}, given in full; (iii) finite computations in exact integer or rational arithmetic
+(the polytope of Section~\ref{sec:rays}, the decompositions of Sections~\ref{sec:small} and~\ref{sec:atoms}, the faces of Section~\ref{sec:thin}); and (iv) interval-arithmetic computations, whose correctness depends on the IEEE~754
+standard and on the programs. Every computation in (iv) was performed by at least two independently written programs, and the enumeration in (iii) by exact programs cross-checked against a floating-point one
+(Section~\ref{sec:comp}). The proof has not been formalised in a proof assistant. Statements that rest on floating-point computation only, and open questions, are collected in Section~\ref{sec:open}
+and are not used in the proof. Section~\ref{sec:limits} describes the scope and limitations of the verification, and Section~\ref{sec:ai} the author's contributions and the use of AI tools.
+
+\section{Reduction to a function of five variables}\label{sec:red}
+
+Throughout, $n=4$ unless said otherwise. If $\min(n,m)\le4$ we may assume $n\le4$ after transposing ($\beta(M^{\T})=\beta(M)$ and $T$ is transposed),
+and $n=4$ after adding zero rows. So let $M\in\R^{4\times N}$ with columns $m_1,\dots,m_N\in\R^4$.
+
+\begin{lemma}[rank reduction]\label{lem:rank}
+Let $n\le5$. The supremum of $\norm T_F$ over all unit vectors $u_x,v_y$ (in all dimensions) is attained with $u_1,\dots,u_n\in\R^2$.
+\end{lemma}
+\begin{proof}
+$\norm T_F^2=\sum M_{xy}M_{x'y'}\ip{u_x}{u_{x'}}\ip{v_y}{v_{y'}}=\Tr(G_AMG_BM^{\T})$, where $G_A,G_B$ are the Gram matrices. For fixed $G_B$ this is
+a linear function of $G_A$ on the compact convex set $\mathcal E_n$ of positive semidefinite matrices with unit diagonal, so its maximum is attained at an extreme point of $\mathcal E_n$ (the supremum over both parties is attained by compactness).
+An extreme point of $\mathcal E_n$ of rank $r$ satisfies $r(r+1)/2\le n$ \cite{LiTam,GPW}. For $n\le5$ this gives $r\le2$, so the extreme point is the Gram matrix of unit vectors in $\R^2$.
+\end{proof}
+
+For $a\in\R^4$ write $X=\cos a$, $Y=\sin a$ (componentwise), and for a matrix $M$ with columns $m_y$,
+\begin{equation}\label{eq:G}
+ P_y=\ip{m_y}{X},\quad Q_y=\ip{m_y}{Y},\qquad G_M(a,\tau)=\sum_{y=1}^N\sqrt{\tau P_y^2+(1-\tau)Q_y^2},\qquad \tau\in[0,1].
+\end{equation}
+We write $\sigma=1-\tau$ throughout.
+
+\begin{lemma}[elimination of the second party]\label{lem:bob}
+Let $u_x=(\cos a_x,\sin a_x)$, $x=1,\dots,4$, and let $v_y$ be unit vectors in $\R^d$. Then $\norm T_F\le\sup_{\phi\in\R,\ \tau\in[0,1]}G_M(a-\phi\mathbf 1,\tau)$.
+\end{lemma}
+\begin{proof}
+Here $T=\sum_yp_yv_y^{\T}\in\R^{2\times d}$ with $p_y=\sum_xM_{xy}u_x$. If $T\ne0$ put $W=T/\norm T_F$. Then
+$\norm T_F=\ip TW=\sum_yp_y^{\T}Wv_y\le\sum_y\norm{W^{\T}p_y}$. The $2\times2$ matrix $WW^{\T}$ is positive semidefinite with trace $1$, so
+$WW^{\T}=R_\phi\,\mathrm{diag}(\tau,1-\tau)R_\phi^{\T}$ for a rotation $R_\phi$ and some $\tau\in[0,1]$, and
+$\norm{W^{\T}p_y}^2=\tau(R_\phi^{\T}p_y)_1^2+(1-\tau)(R_\phi^{\T}p_y)_2^2$ with $R_\phi^{\T}p_y=\sum_xM_{xy}(\cos(a_x-\phi),\sin(a_x-\phi))$.
+\end{proof}
+
+By Lemmas~\ref{lem:rank} and~\ref{lem:bob}, Theorem~\ref{thm:main} follows from
+\begin{equation}\label{eq:star}
+ G_M(a,\tau)\le\beta(M)\qquad\text{for all }M\in\R^{4\times N},\ a\in\R^4,\ \tau\in[0,1]. \tag{$\ast$}
+\end{equation}
+Here and below $\mathbf 1=(1,1,1,1)$ and $e_1,\dots,e_4$ is the standard basis of $\R^4$. Two symmetries will be used: $G_M(a+\pi\mathbf 1,\tau)=G_M(a,\tau)$ and $G_M(a+\tfrac\pi2\mathbf 1,\tau)=G_M(a,1-\tau)$ (the latter since
+$\cos(a+\tfrac\pi2)=-\sin a$, $\sin(a+\tfrac\pi2)=\cos a$). Hence it suffices to prove \eqref{eq:star} for $\tau\in[\tfrac12,1]$.
+
+\section{Reduction to twenty-six matrices}\label{sec:rays}
+
+Fix $(a,\tau)$. The function $h(m)=\sqrt{\tau\ip mX^2+\sigma\ip mY^2}$ is a seminorm on $\R^4$, $G_M=\sum_yh(m_y)$, and
+$\beta(M)=\max_s\sum_y\abs{\ip s{m_y}}$, the maximum being over the eight sign vectors $s\in\{\pm1\}^4$ with $s_1=1$.
+
+Let $\mathcal A$ be the arrangement of the eight hyperplanes $s^\perp$. Since the sign vectors span $\R^4$, the closures of the chambers of $\mathcal A$
+are pointed polyhedral cones, each generated by its extreme rays, and each extreme ray spans a line that is the intersection of three linearly independent
+hyperplanes of $\mathcal A$. On each closed chamber every function $m\mapsto\abs{\ip sm}$ is linear.
+
+\begin{lemma}\label{lem:20}
+The lines orthogonal to three linearly independent sign vectors of $\R^4$ are exactly the $20$ lines spanned by the $12$ vectors $e_i\pm e_j$ $(i<j)$ and the $8$ sign vectors
+$(1,\pm1,\pm1,\pm1)$.
+\end{lemma}
+\begin{proof} A finite computation with integers (all $\binom83$ triples). \end{proof}
+
+Let $r_1,\dots,r_{20}$ be these vectors, $A\in\Z^{8\times20}$ with $A_{sj}=\abs{\ip s{r_j}}$, and
+\[
+ \Pi=\{\mu\in\R^{20}:\ \mu\ge0,\ A\mu\le\mathbf 1\}.
+\]
+Every column of $A$ has a positive entry, so $\Pi$ is a polytope. For $\mu\ge0$ let $M_\mu$ be the $4\times20$ matrix with columns $\mu_jr_j$; then $\beta(M_\mu)=\max_s(A\mu)_s$.
+
+\begin{proposition}\label{prop:rays}
+If \eqref{eq:star} holds for $M_\mu$ for every nonzero vertex $\mu$ of $\Pi$, then \eqref{eq:star} holds for all $4\times N$ matrices and all $N$.
+\end{proposition}
+\begin{proof}
+Fix $(a,\tau)$ and $M$ with columns $m_y$. Each $m_y$ lies in some closed chamber, hence $m_y=\sum_jt_{yj}\epsilon_{yj}r_j$ with $t_{yj}\ge0$, $\epsilon_{yj}=\pm1$,
+the sum being over the extreme rays of that chamber. Since $h$ is a seminorm, $h(m_y)\le\sum_jt_{yj}h(r_j)$; since $\abs{\ip s\cdot}$ is linear on the chamber,
+$\abs{\ip s{m_y}}=\sum_jt_{yj}\abs{\ip s{r_j}}$. With $\mu_j=\sum_yt_{yj}$ we get $G_M\le\sum_j\mu_jh(r_j)=G_{M_\mu}$ and $\beta(M)=\max_s(A\mu)_s=\beta(M_\mu)$.
+So it suffices to prove $\Psi(\mu):=\sum_j\mu_jh(r_j)\le\max_s(A\mu)_s$ for $\mu\ge0$, and, since $\max_s(A\mu)_s>0$ for $\mu\ne0$, by homogeneity $\Psi\le1$ on $\Pi$. As $\Psi$ is linear, its maximum over $\Pi$ is attained at a vertex,
+and at a nonzero vertex $\mu$ the hypothesis gives $\Psi(\mu)=G_{M_\mu}\le\beta(M_\mu)\le1$; at $\mu=0$, $\Psi=0$.
+\end{proof}
+
+\begin{proposition}\label{prop:26}
+$\Pi$ has $988$ vertices. Under permutations and sign changes of the four coordinates (rows), and disregarding the order, signs and common positive scaling of columns,
+the matrices $M_\mu$ of the $987$ nonzero vertices form the $26$ classes of Table~\ref{tab:classes}.
+\end{proposition}
+\begin{proof} An exact vertex enumeration in integer arithmetic; see Section~\ref{sec:comp}. \end{proof}
+
+Row permutations permute the angles, a sign change of row $x$ corresponds to $a_x\mapsto a_x+\pi$, and $h(-m)=h(m)$; so \eqref{eq:star} for one member of a class gives it for all.
+
+\input{tables_classes.tex}
+
+\begin{remark}
+The same reduction applies to any $n$: the columns may be restricted to the rays of the arrangement of the $2^{n-1}$ hyperplanes $s^\perp$ in $\R^n$
+($6$ lines for $n=3$, $20$ for $n=4$, $140$ for $n=5$), and the matrices to the vertices of the corresponding polytope. For $n=3$ one obtains $14$ vertices in $3$ classes.
+\end{remark}
+
+\begin{remark}[related work]\label{rem:related}
+That a bounded number of settings of the second party suffices when the first party's settings are fixed is not new: for the full local polytope (with marginals) Zambrini Cruzeiro and Gisin~\cite{ZCG}
+prove, by Helly's theorem, that every facet is a lifting of one with at most $A^X-X(A-1)$ settings of the second party ($12$ for four binary settings), and Steffinlongo and Renner~\cite{SR} obtain the same bound by a zonotope argument.
+These results concern facets of the polytope with marginals; they do not treat the correlator polytope and do not give a list. What is used here is different in two respects: the function $G_M$ is a sum of a seminorm over columns,
+so that not only the number of columns but their directions can be restricted to the $20$ rays, and the resulting extreme matrices are enumerated explicitly. For correlators and four settings a complete facet list is known only for $4\times4$ \cite{AII};
+the enumeration for $4\times5$ is reported there as not completed.
+\end{remark}
+
+\section{The fourteen classes implied by CHSH}\label{sec:small}
+
+Call a $4\times N$ matrix \emph{trivial} if it has a single nonzero entry $\pm1$, and \emph{CHSH} if its nonzero entries form a $2\times2$ block
+$\begin{pmatrix}\epsilon_{11}&\epsilon_{12}\\ \epsilon_{21}&\epsilon_{22}\end{pmatrix}$ of signs with $\epsilon_{11}\epsilon_{12}\epsilon_{21}\epsilon_{22}=-1$.
+Then $\beta=1$ and $\beta=2$ respectively.
+
+\begin{lemma}\label{lem:chsh}
+\eqref{eq:star} holds for trivial and for CHSH matrices.
+\end{lemma}
+\begin{proof}
+For a trivial matrix $G=\sqrt{\tau\cos^2a_x+\sigma\sin^2a_x}\le1$. For a CHSH matrix in rows $x,x'$, changing the sign of a column does not change $G$ and changing the sign
+of a row amounts to $a_{x'}\mapsto a_{x'}+\pi$, so we may assume the block is $\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. Write $a_x=\psi+\delta$, $a_{x'}=\psi-\delta$. Then
+$\cos a_x+\cos a_{x'}=2\cos\delta\cos\psi$, $\sin a_x+\sin a_{x'}=2\cos\delta\sin\psi$, $\cos a_x-\cos a_{x'}=-2\sin\delta\sin\psi$, $\sin a_x-\sin a_{x'}=2\sin\delta\cos\psi$, so
+\[
+ G=2\abs{\cos\delta}\sqrt{\tau\cos^2\psi+\sigma\sin^2\psi}+2\abs{\sin\delta}\sqrt{\tau\sin^2\psi+\sigma\cos^2\psi}\le2\sqrt{\cos^2\delta+\sin^2\delta}\,\sqrt{\tau+\sigma}=2
+\]
+by the Cauchy--Schwarz inequality.
+\end{proof}
+
+\begin{proposition}\label{prop:small}
+Each of the classes $0$--$13$ of Table~\ref{tab:classes} (those with at most four columns) has a representative $M=\sum_k\lambda_kF_k$ (entrywise; cancellations between terms are allowed) with $\lambda_k>0$, $F_k$ trivial or CHSH, and $\sum_k\lambda_k\beta(F_k)=\beta(M)$
+(Table~\ref{tab:decomp}). Hence \eqref{eq:star} holds for these classes.
+\end{proposition}
+\begin{proof}
+The decompositions are verified in exact arithmetic by \texttt{make\_tables.py} and can also be checked by inspection (they are dual solutions of the linear programme that maximises $\ip MZ$ over the relaxation of the local polytope by the trivial and CHSH inequalities). For fixed $(a,\tau)$, $M\mapsto G_M$ is a seminorm, so $G_M\le\sum_k\lambda_kG_{F_k}\le\sum_k\lambda_k\beta(F_k)=\beta(M)$ by Lemma~\ref{lem:chsh}.
+\end{proof}
+
+\input{tables_decomp.tex}
+
+\begin{remark}
+For the classes $2$, $5$, $7$ equality $G=\beta$ holds at points with $0<\tau<1$ (for every $\tau$; this follows from the equality case of Lemma~\ref{lem:chsh}), so they cannot be handled by a method that needs a margin away from $\tau\in\{0,1\}$.
+\end{remark}
+
+
+\section{Elementary implications: five atoms}\label{sec:atoms}
+
+The seminorm property gives more than Proposition~\ref{prop:small}. Let $B$ be a $4\times K$ matrix for which \eqref{eq:star} holds, let $B'$ be obtained from $B$ by a permutation and sign changes of rows,
+and let $F$ be a $4\times N$ matrix obtained from $B'$ by assigning each column $b'_j$ a column index $y_j\in\{1,\dots,N\}$ and a sign $e_j$, and adding: the $y$-th column of $F$ is $\sum_{j:y_j=y}e_jb'_j$.
+Then, by the triangle inequality for $h$, $G_F=\sum_yh\bigl(\sum_{j:y_j=y}e_jb'_j\bigr)\le\sum_jh(b'_j)=G_{B'}\le\beta(B')=\beta(B)$ for all $(a,\tau)$. Consequently:
+
+\begin{lemma}\label{lem:imply}
+If $M=\sum_k\lambda_kF_k$ entrywise, with $\lambda_k>0$, each $F_k$ obtained as above from a matrix $B_k$ satisfying \eqref{eq:star}, and $\sum_k\lambda_k\beta(B_k)=\beta(M)$, then $M$ satisfies \eqref{eq:star}.
+\end{lemma}
+
+By linear programming duality such a representation exists if and only if the maximum of $\ip MZ$ over the polyhedron of all $Z\in\R^{4\times N}$ with $\sum_j\max_y\abs{\ip{b'_j}{z_y}}\le\beta(B)$, for all $B$ in a given family and all their row images $B'$,
+equals $\beta(M)$ (here $z_y$ are the columns of $Z$). Proposition~\ref{prop:small} is the case of the family $\{\text{trivial},\text{CHSH}\}$.
+
+\begin{proposition}\label{prop:atoms}
+Each of the classes $16,17,18,19,20,22,23$ of Table~\ref{tab:classes} has a representation as in Lemma~\ref{lem:imply} in which every $B_k$ is a CHSH matrix or one of the classes $14,15,21,24,25$.
+Hence, by Propositions~\ref{prop:rays}, \ref{prop:26}, \ref{prop:small} and Lemma~\ref{lem:chsh}, \eqref{eq:star} for all $4\times N$ matrices follows from \eqref{eq:star} for the five matrices of the classes $14$, $15$, $21$, $24$, $25$.
+\end{proposition}
+\begin{proof}
+The representations have two or three terms each. They are verified in exact rational arithmetic by the program \texttt{implied\_exact.py} and are listed in the verification package (file \texttt{implied\_\allowbreak certificates.json}):
+class $16$ uses CHSH and class $14$; class $17$ CHSH and $14$; class $18$ CHSH and $15$; class $19$ CHSH, $15$ and $24$; class $20$ CHSH and $14$; class $22$ CHSH and $24$; class $23$ class $15$ alone.
+\end{proof}
+
+In terms of the points $g_x=W^{\T}u_x$ (so that $h(m)=\norm{\sum_xm_xg_x}$), the five ``atoms'' are the inequalities (A$k$ refers to class $k$)
+\begin{align*}
+ &\norm{g_3-g_4}+\norm{g_2-g_3}+\norm{g_2-g_4}+\norm{g_1-g_2-g_3-g_4}+\norm{g_1+g_2+g_3+g_4}\le6, \tag{A14}\\
+ &2\norm{g_3-g_4}+\sum_{\epsilon,\epsilon'=\pm1}\norm{g_1+\epsilon g_2+\epsilon'(g_3+g_4)}\le8, \tag{A15}\\
+ &\norm{g_3-g_4}+\norm{g_2-g_3}+\norm{g_2-g_4}+\norm{g_1-g_2-g_3-g_4}\\
+ &\qquad+\norm{g_1+g_2}+\norm{g_1+g_3}+\norm{g_1+g_4}\le8, \tag{A21}\\
+ &\norm{g_3-g_4}+\norm{g_2-g_3}+\norm{g_1-g_4}+\norm{g_1+g_2}+\norm{g_1-g_2-g_3-g_4}+\norm{g_1-g_2-g_3+g_4}\\
+ &\qquad+\norm{g_1-g_2+g_3+g_4}+\norm{g_1+g_2+g_3+g_4}\le10, \tag{A24}\\
+ &\sum_{\epsilon_2,\epsilon_3,\epsilon_4=\pm1}\norm{g_1+\epsilon_2g_2+\epsilon_3g_3+\epsilon_4g_4}\le12, \tag{A25}
+\end{align*}
+valid for all unit vectors $u_1,\dots,u_4$ and all $W$ with $\norm W_F\le1$. The last one is a vector-valued Khintchine-type inequality: the average of $\norm{\sum_x\epsilon_xg_x}$ over signs is at most its value $\tfrac32$ for $g_1=\dots=g_4$ a common unit vector and $W$ of rank one.
+The constraint $\norm W_F\le1$ is essential: for $g_1=g_2=e_1$, $g_3=g_4=e_2$ the left-hand side of the last inequality is $8+4\sqrt2\approx13.66>12$.
+The five inequalities are proved in Sections~\ref{sec:main}--\ref{sec:thin} by computation; we do not know a proof that avoids it. In those sections we treat all twelve classes $14$--$25$, which gives seven redundant checks.
+
+\section{The main region \texorpdfstring{$\tfrac12\le\tau\le1-\sigma_0$}{1/2 <= tau <= 1 - sigma0}}\label{sec:main}
+
+\begin{proposition}\label{prop:main}
+For each of the classes $14$--$25$ of Table~\ref{tab:classes}, $G_M(a,\tau)\le\beta(M)$ for all $a\in\R^4$ and all $\tau\in[\tfrac12,1-\sigma_0]$ with $\sigma_0=10^{-3}$.
+\end{proposition}
+
+The proof is a branch-and-bound computation based on three elementary facts.
+
+\begin{lemma}[convexity]\label{lem:convex}
+For fixed $\tau$ and $M$, the function $\Gamma_\tau(e_1,\dots,e_4)=\sum_y\norm{D_\tau\sum_xM_{xy}e_x}$ on $(\R^2)^4$, with $D_\tau=\mathrm{diag}(\sqrt\tau,\sqrt\sigma)$, is convex,
+and $G_M(a,\tau)=\Gamma_\tau(e(a_1),\dots,e(a_4))$ where $e(\alpha)=(\cos\alpha,\sin\alpha)$.
+\end{lemma}
+\begin{proof} Each term is a norm composed with a linear map. \end{proof}
+
+\begin{lemma}[an arc lies in a triangle]\label{lem:tri}
+Let $p\ne q$ be unit vectors in $\R^2$ with $\ip pq>-1$ and let $w=(p+q)/(1+\ip pq)$. Then the shorter arc of the unit circle from $p$ to $q$ lies in the triangle with vertices $p,q,w$.
+\end{lemma}
+\begin{proof}
+$\ip wp=\ip wq=1$, so $w$ is the intersection of the tangent lines at $p$ and $q$. The arc lies in the unit disc, hence in the half-planes $\{z:\ip zp\le1\}$ and $\{z:\ip zq\le1\}$,
+and on the side of the chord $pq$ not containing the origin. The intersection of these three half-planes is the triangle $pqw$.
+\end{proof}
+
+\begin{lemma}[concavity in $\tau$]\label{lem:conc}
+For fixed real $P,Q$ the function $\tau\mapsto r(\tau)=\sqrt{\tau P^2+(1-\tau)Q^2}$ is concave on $[0,1]$. Hence, if $r(\tau_m)>0$,
+$r(\tau)\le r(\tau_m)+\frac{P^2-Q^2}{2r(\tau_m)}(\tau-\tau_m)$ for all $\tau\in[0,1]$.
+\end{lemma}
+\begin{proof} $r$ is the square root of an affine nonnegative function of $\tau$, hence concave, and a concave function lies below its tangent lines. \end{proof}
+
+\begin{lemma}[bound on a box]\label{lem:box}
+Let $\mathcal B$ be a box: for each $x$ an arc $I_x$ of the unit circle of length less than $\pi$ with end points $p_x,q_x$, and an interval $[\tau_m-\eta,\tau_m+\eta]$. Let $V_x=\{p_x,q_x,w_x\}$
+as in Lemma~\ref{lem:tri}. Then $\sup_{\mathcal B}G_M\le\max_c\Lambda(c)$, where $c$ ranges over the $81$ elements of $V_1\times\dots\times V_4$ and $\Lambda(c)$ is the right-hand side of \eqref{eq:Lambda} below, for any choice of the sets $Y_1(c)$ allowed there.
+\end{lemma}
+\begin{proof}
+For each fixed $\tau$, by Lemmas~\ref{lem:convex} and~\ref{lem:tri} and since a convex function on a product of triangles attains its maximum at a vertex,
+\[
+ \sup_{e_x\in I_x}\Gamma_\tau(e)\ \le\ \max_{c\in V_1\times\dots\times V_4}\Gamma_\tau(c).
+\]
+For each of the $81$ vertex combinations $c$, with $P_y,Q_y$ the two coordinates of $\sum_xM_{xy}c_x$, Lemma~\ref{lem:conc} gives for all $\tau$ in the interval
+\begin{equation}\label{eq:Lambda}
+ \Gamma_\tau(c)\ \le\ \sum_{y\in Y_1}r_y(\tau_m)+\eta\,\Bigl\lvert\sum_{y\in Y_1}\frac{P_y^2-Q_y^2}{2r_y(\tau_m)}\Bigr\rvert+\sum_{y\notin Y_1}\ \sup_{\abs{\tau-\tau_m}\le\eta}r_y(\tau),
+\end{equation}
+where $Y_1=Y_1(c)$ is any set of columns with $r_y(\tau_m)>0$ (in the programs: those with a certified lower bound $>10^{-6}$). The vertices $w_x$ are not unit vectors, which is immaterial for $\Gamma_\tau$ and for Lemma~\ref{lem:conc}.
+\end{proof}
+
+\emph{Parametrisation and covering.} To avoid trigonometric functions the programs use the rational parametrisation
+$e=R^k\bigl(\tfrac{1-q^2}{1+q^2},\tfrac{2q}{1+q^2}\bigr)$, $k\in\{0,1,2,3\}$, where $R$ is the rotation by $\pi/2$ and $q$ ranges over $[-\tfrac12,\tfrac12]$
+(an arc of about $106^\circ$ centred at $k\pi/2$), so that the four values of $k$ cover the circle. By the symmetry $a\mapsto a+\pi\mathbf 1$ the first angle may be restricted to $k\in\{0,1\}$,
+which covers more than a half circle. The initial boxes are the $2\cdot4^3$ combinations of $k$, each $q$-interval cut in two, with $\tau\in[\tfrac12,1-\sigma_0]$.
+In the programs the vertices are enclosed in intervals, the bound of Lemma~\ref{lem:box} is evaluated on these enclosures, and the last sum in \eqref{eq:Lambda} is bounded by direct interval evaluation. A box is discarded if the bound is $\le\beta$; otherwise it is bisected in the coordinate that contributes most to the bound. Termination with all boxes discarded proves Proposition~\ref{prop:main}.
+The box counts are in Table~\ref{tab:runs}.
+
+\section{The thin region \texorpdfstring{$0\le\sigma\le\sigma_1$}{0 <= sigma <= sigma1}}\label{sec:thin}
+
+\begin{proposition}\label{prop:thin}
+For each of the classes $14$--$25$ of Table~\ref{tab:classes}, $G_M(a,1-\sigma)\le\beta(M)$ for all $a\in\R^4$ and all $\sigma\in[0,\sigma_1]$ with $\sigma_1=2\cdot10^{-3}$.
+\end{proposition}
+
+Propositions~\ref{prop:main} and~\ref{prop:thin}, with the symmetry $\tau\leftrightarrow1-\tau$, give \eqref{eq:star} for the classes $14$--$25$; with Propositions~\ref{prop:rays}, \ref{prop:26} and~\ref{prop:small}
+this proves \eqref{eq:star}, hence Theorem~\ref{thm:main}.
+
+Write $f_y(\sigma)=\sqrt{(1-\sigma)P_y^2+\sigma Q_y^2}$, so that $G=\sum_yf_y$, and $\mathcal N(X)=\sum_y\abs{P_y}=\norm{M^{\T}X}_1$ for $X$ in the cube $K=[-1,1]^4$. $\mathcal N$ is convex with maximum $\beta$ on $K$.
+
+\subsection{Charts}
+For $\varepsilon\in\{\pm1\}^4$ and $q\in[-1,1]^4$ let
+\begin{equation}\label{eq:chart}
+ X_x=\varepsilon_x(1-2\nu_x),\qquad Y_x=\varepsilon_x\omega_x,\qquad \nu_x=\frac{q_x^2}{1+q_x^2},\qquad \omega_x=\frac{2q_x}{1+q_x^2}.
+\end{equation}
+Then $X_x^2+Y_x^2=1$, the angle of $(X_x,Y_x)$ ranges over an arc of length $\pi$ centred at $0$ or $\pi$, and $\omega_x^2=4\nu_x(1-\nu_x)\le4\nu_x$. The $16$ charts cover all angle vectors;
+by $a\mapsto a+\pi\mathbf 1$ the $8$ charts with $\varepsilon_1=1$ suffice. On $[-1,1]$, $\nu$ is increasing in $\abs q$ and $\omega$ is increasing in $q$.
+
+\subsection{Tight faces}
+A face $\Phi$ of $K$ is given by a set $J\subseteq\{1,2,3,4\}$ of \emph{pinned} coordinates and signs $\varepsilon_x$, $x\in J$: $\Phi=\{X\in K:X_x=\varepsilon_x\ (x\in J)\}$. Call $\Phi$ \emph{tight} if $\mathcal N\equiv\beta$ on $\Phi$.
+Since $\mathcal N$ is convex and $\mathcal N\le\beta$, $\Phi$ is tight if and only if $\mathcal N=\beta$ at its centre.
+
+\begin{lemma}\label{lem:faces}
+Let $\Phi$ be a tight face, and $\ell_y(X)=\ip{m_y}X$.
+\begin{enumerate}
+\item[(a)] Each column is of \emph{type II}, $\ell_y\equiv0$ on $\Phi$, or of \emph{type I}, $\ell_y\ne0$ on the relative interior of $\Phi$ with constant sign $\sig_y$.
+\item[(b)] If $y$ is of type II then $M_{xy}=0$ for $x\notin J$ and $\sum_{x\in J}M_{xy}\varepsilon_x=0$.
+\item[(c)] Let $c_x=\sum_{y\in\mathrm I}\sig_yM_{xy}$ and $\gamma_x=\varepsilon_xc_x$ for $x\in J$. Then $c_x=0$ for $x\notin J$, $\sum_{x\in J}\gamma_x=\beta$, and
+ for every $X\in\R^4$, writing $X_x=\varepsilon_x(1-2\nu_x)$ for $x\in J$,
+ \begin{equation}\label{eq:R0}
+  \sum_{y\in\mathrm I}\sig_y\ell_y(X)=\beta-R_0,\qquad R_0:=2\sum_{x\in J}\gamma_x\nu_x .
+ \end{equation}
+\item[(d)] $\gamma_x\ge\sum_{y\in\mathrm{II}}\abs{M_{xy}}\ge0$ for $x\in J$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) $\mathcal N=\sum_y\abs{\ell_y}$ is constant on $\Phi$ and each $\abs{\ell_y}$ is convex; a convex function whose sum with other convex functions is affine is itself affine. So $\abs{\ell_y}$ is affine on $\Phi$,
+i.e.\ $\ell_y\ge0$ on $\Phi$ or $\ell_y\le0$ on $\Phi$; an affine function that is $\ge0$ on $\Phi$ and not identically zero is positive on the relative interior.
+(b) $\ell_y$ restricted to $\Phi$ is $\sum_{x\in J}M_{xy}\varepsilon_x+\sum_{x\notin J}M_{xy}X_x$ with $X_x$ free in $[-1,1]$.
+(c) The linear function $L=\sum_{\mathrm I}\sig_y\ell_y=\sum_xc_xX_x$ equals $\mathcal N=\beta$ on $\Phi$, for all values of the free coordinates; hence $c_x=0$ for $x\notin J$ and $\sum_{x\in J}c_x\varepsilon_x=\beta$, and \eqref{eq:R0} follows.
+(d) Start from a point of the relative interior of $\Phi$ and replace $X_x$ by $\varepsilon_x(1-2\nu)$ with $\nu>0$ small (the point stays in $K$). The type~I columns keep their signs, so by (b), (c)
+$\mathcal N=\beta-2\gamma_x\nu+2\nu\sum_{\mathrm{II}}\abs{M_{xy}}\le\beta$.
+\end{proof}
+
+We call a chart \emph{compatible} with a face if its signs $\varepsilon_x$ agree with those of the face on $J$. For a tight face and a compatible chart, put $m_{xy}=M_{xy}\varepsilon_x$. By (b), for $y$ of type II,
+\begin{equation}\label{eq:PQ2}
+ P_y=-2\sum_{x\in J}m_{xy}\nu_x,\qquad Q_y=\sum_{x\in J}m_{xy}\omega_x .
+\end{equation}
+
+\subsection{Model inequalities}
+\begin{definition}\label{def:model}
+Let $d\ge1$, $\gamma\in\R^d$, and $m_1,\dots,m_c\in\Z^d$ with $\gamma_x\ge\sum_y\abs{m_{xy}}$ for all $x$. A number $\rho\ge0$ is a \emph{model constant} for $(\gamma;m_1,\dots,m_c)$ if
+\begin{equation}\label{eq:model}
+ \sum_{y=1}^c\sqrt{\ip{m_y}{z^2}^2+\sigma\ip{m_y}z^2}\ \le\ \ip\gamma{z^2}+\sigma\frac\rho2\qquad\text{for all }z\in\R^d,\ \sigma\ge0,
+\end{equation}
+where $z^2=(z_1^2,\dots,z_d^2)$. For $c=0$ we take $\rho=0$.
+\end{definition}
+The inequality is invariant under $z\mapsto\lambda z$, $\sigma\mapsto\lambda^2\sigma$. Coordinates on which all $m_y$ vanish may be deleted (set $z_x=0$; this only decreases the right-hand side as $\gamma_x\ge0$).
+
+\begin{lemma}\label{lem:model}
+Let $\Phi$ be a tight face and $\rho$ a model constant for $(\gamma;(m_y)_{y\in\mathrm{II}})$ with $\gamma$ and $m_y=(m_{xy})_{x\in J}$ as above. Then at every point of a chart compatible with $\Phi$,
+$\sum_{y\in\mathrm{II}}\sqrt{P_y^2+\sigma Q_y^2}\le R_0+\sigma\rho$ for all $\sigma\ge0$.
+\end{lemma}
+\begin{proof}
+By \eqref{eq:PQ2} the left-hand side is a convex function of $(\omega_x)_{x\in J}$ for fixed $\nu$, and $\abs{\omega_x}\le2\sqrt{\nu_x}$; so it is at most its value at some vertex $\omega_x=2\varsigma_x\sqrt{\nu_x}$, $\varsigma_x=\pm1$, of the box.
+With $z_x=\varsigma_x\sqrt{\nu_x}$ we have $P_y=-2\ip{m_y}{z^2}$, $Q_y=2\ip{m_y}z$, $R_0=2\ip\gamma{z^2}$, and \eqref{eq:model} multiplied by $2$ is the claim. The hypothesis of Definition~\ref{def:model} is Lemma~\ref{lem:faces}(d).
+\end{proof}
+
+\begin{proposition}[face certificate]\label{prop:face}
+Let $\Phi$ be a tight face with model constant $\rho_\Phi$. Suppose that at a point of a compatible chart $\sig_yP_y>0$ for all $y$ of type I and
+\begin{equation}\label{eq:R1}
+ R_1:=\sum_{y\in\mathrm I}\Bigl(\frac{\abs{P_y}}2-\frac{Q_y^2}{2\abs{P_y}}\Bigr)\ \ge\ \rho_\Phi .
+\end{equation}
+Then $G_M(a,1-\sigma)\le\beta$ for all $\sigma\in[0,1]$ at this point.
+\end{proposition}
+\begin{proof}
+$f_y$ is concave in $\sigma$, so $f_y(\sigma)\le f_y(0)+\sigma f_y'(0)=\abs{P_y}+\sigma(Q_y^2-P_y^2)/(2\abs{P_y})$ for $y\in\mathrm I$. By \eqref{eq:R0}, $\sum_{\mathrm I}\abs{P_y}=\beta-R_0$. Thus
+$\sum_{\mathrm I}f_y\le\beta-R_0-\sigma R_1$. For $y\in\mathrm{II}$, $f_y\le\sqrt{P_y^2+\sigma Q_y^2}$, and Lemma~\ref{lem:model} gives $\sum_{\mathrm{II}}f_y\le R_0+\sigma\rho_\Phi$. Adding, $G\le\beta-\sigma(R_1-\rho_\Phi)\le\beta$.
+\end{proof}
+
+The point of Proposition~\ref{prop:face} is that the term $R_0$, which vanishes on the face together with the type~II columns at all scales, cancels exactly; what remains is the inequality \eqref{eq:R1},
+which in the computations holds with a margin near the relative interior of each tight face.
+
+\subsection{Proving model constants}
+
+\begin{lemma}[tangent lines]\label{lem:tangent}
+Let $a\ge\abs P$, $b\ge0$ and $Q^2\le2b\bigl(a+\sqrt{a^2-P^2}\bigr)$. Then $\sqrt{P^2+\sigma Q^2}\le a+\sigma b$ for all $\sigma\ge0$.
+\end{lemma}
+\begin{proof}
+$(a+\sigma b)^2-P^2-\sigma Q^2=b^2\sigma^2+(2ab-Q^2)\sigma+(a^2-P^2)$. If $Q^2\le2ab$ all three terms are nonnegative. Otherwise $b>0$ and $0<Q^2-2ab\le2b\sqrt{a^2-P^2}$,
+so the discriminant $(Q^2-2ab)^2-4b^2(a^2-P^2)$ is $\le0$ and the quadratic is nonnegative.
+\end{proof}
+
+Fix $(\gamma;m_1,\dots,m_c)$ and $z\ne0$; write $P_y=\ip{m_y}{z^2}$, $Q_y=\ip{m_y}z$, $R=\ip\gamma{z^2}$ and $S=R-\sum_y\abs{P_y}$. By the hypothesis on $\gamma$, $S\ge\sum_x(\gamma_x-\sum_y\abs{m_{xy}})z_x^2\ge0$.
+
+\begin{lemma}[shares]\label{lem:shares}
+Let $\theta_y\ge0$ with $\sum_y\theta_y\le1$. Then for all $\sigma\ge0$
+\[
+ \sum_y\sqrt{P_y^2+\sigma Q_y^2}\le R+\frac\sigma2\sum_y\frac{Q_y^2}{a_y+\sqrt{\theta_yS(2\abs{P_y}+\theta_yS)}},\qquad a_y=\abs{P_y}+\theta_yS,
+\]
+where a term with $Q_y=0$ is read as $0$, provided the denominators of the other terms are positive.
+\end{lemma}
+\begin{proof} Apply Lemma~\ref{lem:tangent} to each column with intercept $a_y$ and $b_y=Q_y^2/\bigl(2(a_y+\sqrt{a_y^2-P_y^2})\bigr)$; note $a_y^2-P_y^2=\theta_yS(2\abs{P_y}+\theta_yS)$ and $\sum_ya_y\le R$. \end{proof}
+
+\begin{lemma}[nesting]\label{lem:nest}
+Let $O\subseteq\{1,\dots,c\}$ be a set of columns with $P_y\ne0$, $s_y=\operatorname{sign}P_y$, and let $\gamma'=\gamma-\sum_{y\in O}s_ym_y$. Then $\gamma'_x\ge\sum_{y\notin O}\abs{m_{xy}}$, and if $\rho'$ is a model constant for
+$(\gamma';(m_y)_{y\notin O})$ then for all $\sigma\ge0$
+\[
+ \sum_y\sqrt{P_y^2+\sigma Q_y^2}\le R+\frac\sigma2\Bigl(\sum_{y\in O}\frac{Q_y^2}{\abs{P_y}}+\rho'\Bigr).
+\]
+\end{lemma}
+\begin{proof}
+For $y\in O$, $\sqrt{P_y^2+\sigma Q_y^2}\le\abs{P_y}+\sigma Q_y^2/(2\abs{P_y})$. For the remaining columns \eqref{eq:model} gives the bound $\ip{\gamma'}{z^2}+\sigma\rho'/2$, and $\ip{\gamma'}{z^2}=R-\sum_{O}\abs{P_y}$.
+\end{proof}
+
+By Lemmas~\ref{lem:shares} and~\ref{lem:nest}, $\rho$ is a model constant for $(\gamma;m_1,\dots,m_c)$ as soon as, for every $z\ne0$, at least one of the bounds
+\begin{equation}\label{eq:rhobounds}
+ \sum_y\frac{Q_y^2}{a_y+\sqrt{\theta_yS(2\abs{P_y}+\theta_yS)}}\quad(\text{some }\theta)\qquad\text{or}\qquad \sum_{y\in O}\frac{Q_y^2}{\abs{P_y}}+\rho'(O,s)\quad(\text{some }O\ne\emptyset)
+\end{equation}
+is at most $\rho$. These expressions are homogeneous of degree $0$ in $z$. The programs prove this by branch and bound over the boundary of the cube $[-1,1]^d$ (one coordinate fixed to $1$, by $z\mapsto-z$),
+using interval arithmetic, a small fixed set of candidate $\theta$ per box, all subsets $O$ whose columns have a definite sign on the box, and model constants $\rho'$ for the sub-models
+obtained recursively (the recursion terminates because the number of columns decreases). Lower bounds for $S$ are obtained from the exact linear form $\ip{\gamma-\sum_ys_ym_y}{z^2}$ on boxes where the signs $s_y$ are definite.
+
+\begin{remark}
+Near directions $z$ at which some columns vanish at a smaller scale than the others, the first expression in \eqref{eq:rhobounds} is of the form $0/0$ and is not amenable to interval evaluation;
+the second expression delegates those columns to a sub-model in which they are the only scale.
+\end{remark}
+
+\subsection{The other certificates}
+\begin{lemma}\label{lem:A}
+For $0\le\sigma\le\sigma_1$, $f_y(\sigma)\le\abs{P_y}+\mathrm{ex}_y$ with
+\[
+ \mathrm{ex}_y=\min\Bigl(\sqrt{\sigma_1}\,\abs{Q_y},\ \sigma_1\max\Bigl(0,\frac{Q_y^2}{2\abs{P_y}}-\frac{\abs{P_y}}2\Bigr)\Bigr),
+\]
+the second expression being used only if $P_y\ne0$.
+\end{lemma}
+\begin{proof} $f_y\le\sqrt{P_y^2+\sigma Q_y^2}\le\abs{P_y}+\sqrt\sigma\abs{Q_y}$, and by concavity $f_y(\sigma)\le\abs{P_y}+\sigma(Q_y^2-P_y^2)/(2\abs{P_y})$. \end{proof}
+
+A box of a chart is certified if one of the following holds on it (with rigorous interval bounds), where $\mathrm{ex}=\sum_y\mathrm{ex}_y$:
+\begin{description}
+\item[A] $\mathcal N+\mathrm{ex}\le\beta$. (Lemma~\ref{lem:A}.)
+\item[FACE] the hypotheses of Proposition~\ref{prop:face} for some tight face compatible with the chart.
+\item[FA] for some compatible tight face, $\sig_yP_y>0$ for all its type~I columns and $R_0-\sum_{y\in\mathrm{II}}\abs{P_y}\ge\mathrm{ex}$. (Then $\mathcal N=\beta-R_0+\sum_{\mathrm{II}}\abs{P_y}$ by \eqref{eq:R0}, and Lemma~\ref{lem:A} applies.
+ The left side is bounded below both directly and by $2\sum_J(\gamma_x-\sum_{\mathrm{II}}\abs{m_{xy}})\nu_x$.)
+\item[C1] for some column $y_0$: $P_y\ne0$ for $y\ne y_0$, and with $R_0'=\beta-\sum_{y\ne y_0}\abs{P_y}$, $R_1'=\sum_{y\ne y_0}\bigl(\tfrac{\abs{P_y}}2-\tfrac{Q_y^2}{2\abs{P_y}}\bigr)$: $R_1'\ge0$ and $Q_{y_0}^2\le2R_0'R_1'$ (the programs also require $R_0'>0$).
+ (Then $G\le\beta-R_0'-\sigma R_1'+\sqrt{P_{y_0}^2+\sigma Q_{y_0}^2}$, $R_0'\ge\abs{P_{y_0}}$ because $\mathcal N\le\beta$, and Lemma~\ref{lem:tangent} applies with $a=R_0'$, $b=R_1'$.)
+\end{description}
+FACE and C1 are valid for all $\sigma\in[0,1]$; A and FA for $\sigma\le\sigma_1$. Uncertified boxes are bisected. Termination proves Proposition~\ref{prop:thin}.
+
+\begin{remark}
+Certificate FA is what makes the computation small: near a tight face it bounds $\mathcal N$ through the exact identity \eqref{eq:R0}, which does not involve the free coordinates, instead of through interval evaluation of $\mathcal N$.
+For the $4\times4$ matrix $M_{\mathrm{II}}$ of Section~\ref{sec:gisin} it reduced the number of boxes from $6.4\times10^7$ to $4.9\times10^5$ for $\sigma_1=2\cdot10^{-5}$.
+\end{remark}
+
+\section{Computations}\label{sec:comp}
+
+\subsection{Interval arithmetic}
+All real computations are done on intervals $[\underline x,\overline x]$ of IEEE~754 binary64 numbers. Each of the operations $+,-,\times,\div,\sqrt{\ }$ is performed in round-to-nearest mode and the result is widened by one unit in the last place
+in both directions; since these operations are correctly rounded, the exact result lies in the widened interval. No other floating-point operations are used on quantities that enter a proof (in particular no trigonometric functions),
+and the C programs are compiled without fused multiply--add contraction and without value-unsafe optimisations. Lower bounds of quantities that are nonnegative by an identity (for instance $S$ above) are clamped at $0$.
+Box end points are binary64 numbers. The decimal bounds $1-\sigma_0$ and $\sigma_1$ are replaced by their binary64 approximations, which is harmless because the two regions overlap in $\sigma\in[10^{-3},2\cdot10^{-3}]$.
+Exact operations (negation, absolute value, minimum, maximum, comparisons, multiplication by $\pm2$ and $\tfrac12$) are used unwidened; the default rounding mode is assumed, and no overflow occurs.
+
+\subsection{Programs}
+Three sets of programs were written; the second and third were written without access to the source of the first.
+\begin{itemize}
+\item[(P1)] \texttt{chsh\_lp.py} (Table~\ref{tab:decomp}), \texttt{implied\_exact.py} (Proposition~\ref{prop:atoms}), \texttt{rays4.py} (rays, polytope, classes; floating-point double description, see below), \texttt{bnb\_ivm.c} (Section~\ref{sec:main}), \texttt{lemma2.py} with \texttt{models2.py} and \texttt{ivnp.py} (Section~\ref{sec:thin}).
+\item[(P2)] \texttt{verify\_iv.py}: a second implementation of Section~\ref{sec:main} (different charts, breadth-first search, different splitting rule).
+\item[(P3)] \texttt{indep4N/}: \texttt{rays.py} (exact integer double description for Lemma~\ref{lem:20} and Proposition~\ref{prop:26}), \texttt{compare\_and\_small.py} (its own decompositions of the classes $0$--$8$ only; those of the classes $9$--$13$ in Table~\ref{tab:decomp} are checked by (P1) and \texttt{make\_tables.py}), \texttt{faces4N.py}, \texttt{modelprove.c}, \texttt{thinN.c} (Section~\ref{sec:thin}; chart $z=\sin(\theta/2)$)
+ and \texttt{mainN.c} (Section~\ref{sec:main}).
+\end{itemize}
+The vertex enumeration in (P1) used a floating-point build of \texttt{cddlib}; Proposition~\ref{prop:26} rests on the exact enumeration in (P3), which produced the same $988$ vertices and $26$ classes (a third enumeration, \texttt{audit\_enum.py}, written during an audit of this manuscript, agrees).
+Each program recomputes $\beta$ by enumeration of sign vectors and the tight faces and their data $(J,\varepsilon,\mathrm{I},\mathrm{II},\sig,\gamma)$ in exact integer arithmetic, and checks the identities of Lemma~\ref{lem:faces} for every face it uses.
+Note that the validity of a FACE or FA certificate requires only those identities for the face used, not completeness of the list of faces.
+
+\subsection{Results}
+Table~\ref{tab:runs} lists, for each of the classes $14$--$25$, the number of boxes examined by each program. All runs terminated with every box certified. The classes $9$--$13$ were also proved by (P1) and (P3) in both regions and by (P2) in the main region, although Proposition~\ref{prop:small} makes this unnecessary. The main-region programs of (P1) and (P3) stop without a proof (minimum box width or time limit reached) on the classes $2$, $5$, $7$, as they must since equality holds there at interior $\tau$,
+and (P3) also checked that its main-region program fails to prove the false statement $G\le\beta-1.1\,g$ (on at least one chart) and proves $G\le\beta-0.9\,g$ for three classes, $g$ being the numerically computed gap $\beta-\max G$ on the region.
+For the classes $9$--$25$ the model constants needed are $45$ in number ($118$ including sub-models) in (P3); in (P1) they are proved on demand and logged with each run. Representative values: for the face $\{X_2=X_3=1\}$ of $M_{\mathrm{II}}$,
+$\gamma=(3,3)$, $m=(-1,1)$, the exact model constant is $1/3$ (by Lemma~\ref{lem:tangent}, attained at $z=(1,-1)$) and the proved values are between $0.35$ and $0.38$; the largest proved constant is $5.04$.
+
+\input{tables_runs.tex}
+
+\subsection{Reproduction}
+The accompanying verification package (provided as ancillary material) contains all programs, the recorded outputs and a script \texttt{verify\_all.sh} that re-runs the computations on which the proof depends; the file \texttt{hsg/REPRODUCE.md} lists the individual commands. On an Apple M3 Max the script takes about three quarters of an hour, dominated by class~$14$.
+
+\section{The two Gisin inequalities}\label{sec:gisin}
+The $4\times4$ local correlation polytope has, besides the trivial and CHSH facets, two classes of facets found by Gisin, and no others, by a theorem of Avis, Imai and Ito \cite[Theorem~9]{AII} (obtained there by computer enumeration):
+\[
+ M_{\mathrm I}=\begin{pmatrix}-2&2&1&1\\1&2&-2&-1\\1&1&2&-2\\2&1&1&2\end{pmatrix},\ \beta=10;\qquad
+ M_{\mathrm{II}}=\begin{pmatrix}2&1&1&0\\1&-1&-1&-1\\1&-1&-1&1\\0&-1&1&0\end{pmatrix},\ \beta=6.
+\]
+Since $\norm T_F$ is a seminorm in $M$ and $\{\beta\le1\}$ is the polar of the local polytope, \eqref{eq:S} for all $4\times4$ matrices is equivalent to \eqref{eq:S} for the facets, and this gives a second route to the $4\times4$ case:
+both $M_{\mathrm I}$ and $M_{\mathrm{II}}$ were proved directly by the methods of Sections~\ref{sec:main} and~\ref{sec:thin} ($M_{\mathrm I}$: $240{,}392$ boxes for $\sigma\ge10^{-6}$ and $825{,}448$ for $\sigma\le10^{-4}$;
+$M_{\mathrm{II}}$: $1{,}935{,}016$ boxes for $\sigma\ge10^{-3}$ and $2{,}446{,}784$ for $\sigma\le2\cdot10^{-3}$). The $4\times4$ case is now a special case of Theorem~\ref{thm:main} and does not depend on the facet classification.
+The columns of $M_{\mathrm I},M_{\mathrm{II}}$ are not all rays of the arrangement $\mathcal A$ (e.g.\ $(2,1,1,0)=(1,1,0,0)+(1,0,1,0)$), which does not contradict Proposition~\ref{prop:rays}: the ray matrices are a sufficient set.
+
+
+\section{A dimension-dependent constant}\label{sec:G}
+\begin{proof}[Proof of Proposition~\ref{prop:G}]
+Let $u_x\in S^{r-1}$, let $g$ be uniform on $S^{r-1}$, $s_x=\operatorname{sign}\ip{u_x}g$, and $c=\mathbb E\abs{g_1}=\Gamma(\tfrac r2)/(\sqrt\pi\,\Gamma(\tfrac{r+1}2))$. By symmetry $\mathbb E[s_xg]=c\,u_x$ and $\mathbb E[gg^{\T}]=I/r$.
+With $U$ the matrix with rows $u_x$,
+\[
+ 0\preceq\mathbb E\bigl[(s-rc\,Ug)(s-rc\,Ug)^{\T}\bigr]=\mathbb E[ss^{\T}]-2rc^2G_A+rc^2G_A=\mathbb E[ss^{\T}]-rc^2G_A ,
+\]
+so $G_A\preceq k_r\,\mathbb E[ss^{\T}]$ with $k_r=1/(rc^2)$. As $MG_BM^{\T}\succeq0$,
+\begin{align*}
+ \norm T_F^2=\Tr(G_AMG_BM^{\T})&\le k_r\,\mathbb E\,\Tr(ss^{\T}MG_BM^{\T})=k_r\,\mathbb E\Bigl\lVert\sum_y(M^{\T}s)_yv_y\Bigr\rVert^2\\
+ &\le k_r\,\mathbb E\,\norm{M^{\T}s}_1^2\le k_r\beta(M)^2 .
+\end{align*}
+The statements for $\min(n,m)\le5$ and $\le9$ follow from the rank bound $r(r+1)/2\le n$ used in Lemma~\ref{lem:rank} and the monotonicity of $k_r$.
+\end{proof}
+The matrix inequality $G_A\preceq k_r\mathbb E[ss^{\T}]$, with $k_r=\pi\gamma(r)/2$ in the notation of \cite{BOV}, is \cite[Lemma~1]{BOV}, which states that
+$t\mapsto\tfrac2\pi(\arcsin t-t/\gamma(r))$ is of positive type for $S^{r-1}$, where $\gamma(r)=\tfrac2r(\Gamma(\tfrac{r+1}2)/\Gamma(\tfrac r2))^2$, and is applied to vectors in $S^{r-1}$ in the proof of \cite[Theorem~3]{BOV}; the short proof above is included to make the paper self-contained.
+For $r\to\infty$ this is the proof of the constant $\sqrt{\pi/2}$ in \cite{Wu} (Nesterov's $\pi/2$ theorem \cite{Nesterov}). The constant $k_r$ is optimal in this matrix inequality (see the proof of \cite[Lemma~1]{BOV} and \cite[Theorem~3 of the arXiv version]{BBT});
+for \eqref{eq:S} with $\min(n,m)=4$ it is superseded by Theorem~\ref{thm:main}.
+
+\section{Numerical observations and open questions}\label{sec:open}
+The statements of this section are not proved here and are not used in the proofs above.
+
+\subsection*{Numerical observations}
+\begin{enumerate}
+\item[(O1)] For each of the classes $14$--$25$ the maximum of $\ip MZ$ over the relaxation of the local polytope by the trivial and CHSH inequalities exceeds $\beta(M)$
+ (for class $14$ it is $22/3$ against $\beta=6$), so these classes are not sums of CHSH and trivial matrices with additive $\beta$. (Floating-point linear programming.)
+\item[(O2)] None of the five classes $14,15,21,24,25$ has a representation as in Lemma~\ref{lem:imply} in terms of CHSH, trivial matrices and the other eleven classes: the corresponding linear programmes have values
+ $7$, $9$, $26/3$, $32/3$, $64/5$ against $\beta=6,8,8,10,12$. (Floating-point linear programming.)
+\item[(O3)] For the classes $14$--$25$ and for $M_{\mathrm I}$, $M_{\mathrm{II}}$ the inequality $G_M\le\beta$ appears to be strict for $0<\tau<1$, with $\beta-\sup_aG_M$ of order $\sigma$ as $\sigma\to0$;
+ for $M_{\mathrm I}$ and $M_{\mathrm{II}}$ a second-order expansion predicts the constants $\tfrac83$ and $\tfrac13$ (for $M_{\mathrm{II}}$ approached slowly).
+\item[(O4)] For five settings there are $140$ rays, and $6{,}000$ samples ($25$ of which were not exact vertices) of vertices of the polytope analogous to $\Pi$ fell into $3{,}419$ distinct symmetry classes; of $150$ of these classes that were tested, $138$ are not implied,
+ in the sense of Lemma~\ref{lem:imply}, by CHSH and the five atoms of Section~\ref{sec:atoms}. This suggests that the reduction to a short list of atoms does not carry over to $n=5$ without a new idea.
+\end{enumerate}
+
+\subsection*{Open questions}
+\begin{enumerate}
+\item[(Q1)] (Wu~\cite{Wu}.) Does \eqref{eq:S} hold for all $n,m$? Theorem~\ref{thm:main} settles $\min(n,m)\le4$; for $\min(n,m)\ge5$ only the constants of Proposition~\ref{prop:G} and the constant $\sqrt{\pi/2}$ of \cite{Wu} are known.
+\item[(Q2)] Is there a proof of the five inequalities of Section~\ref{sec:atoms}, in particular of the Khintchine-type inequality for class $25$, that does not use computer assistance?
+ Does the analogue for $n$ vectors, $\mathbb E_\epsilon\norm{\sum_x\epsilon_xg_x}\le\mathbb E_\epsilon\abs{\sum_x\epsilon_x}$ for $g_x=W^{\T}u_x$ with $\norm W_F\le1$, hold for all $n$? (It is a special case of \eqref{eq:S}.)
+\item[(Q3)] Find an explicit local hidden variable model for the correlations of Corollary~\ref{cor:local}; the proof given here is non-constructive.
+\end{enumerate}
+
+\section{Scope and limitations of the verification}\label{sec:limits}
+\begin{enumerate}
+\item The proof is computer assisted and has not been formalised. Its correctness depends on the programs and on IEEE~754 arithmetic as implemented by the compiler, the C library functions \texttt{sqrt} and \texttt{nextafter}, NumPy's elementwise operations, and the processor (arm64);
+ it assumes the default rounding mode and the absence of overflow.
+\item The three sets of programs (P1)--(P3) are independently written code but share the mathematical arguments of Sections~\ref{sec:red}--\ref{sec:thin}; they guard against programming errors, not against an error in those arguments.
+ (P3) uses a different chart in the thin region ($z=\sin(\theta/2)$), for which Proposition~\ref{prop:thin} rests on Lemma~\ref{lem:model} with $\omega^2=4\nu(1-\nu)$ rather than on \eqref{eq:chart}.
+\item The rank bound for extreme correlation matrices \cite{LiTam,GPW} is cited, not re-proved.
+\item The exact vertex enumeration behind Proposition~\ref{prop:26} was carried out by the exact program of (P3) and confirmed by \texttt{audit\_enum.py}, which verifies in exact rational arithmetic the candidates found by a floating-point screening; the enumeration in (P1) is floating point.
+\item Box counts depend on the splitting heuristics and are reported only to document the runs.
+\item The reduction to $26$ classes and to five atoms is specific to $n=4$.
+\item The arguments and computations have been checked by the automated procedures described in Sections~\ref{sec:comp} and~\ref{sec:ai}, but not by a human expert.
+ The literature search for earlier proofs of \eqref{eq:S} with $n,m\ge4$, last repeated on 25 December 2026, found none; at that date \cite{Wu} was at version~2, which states the case $n,m\ge4$ to be open.
+\end{enumerate}
+
+\section{Author contributions and use of AI tools}\label{sec:ai}
+The author conceived, directed and supervised this research: the author set its aim, devised the strategy by which the problem was selected (a survey of open questions stated in recent papers) and chose the inequality of~\cite{Wu} as the target,
+determined the order of attack (the $4\times4$ case, then the reduction of the $4\times N$ case to finitely many matrices), corrected the course of the work by pointing out that the classification of~\cite{AII} contains two non-CHSH facet classes
+where an intermediate computer search had found one, and required the independent re-implementation, auditing and literature checks reported above.
+The mathematical arguments, the programs and computations, and the text were generated with a generative AI system (Claude, Anthropic; model ``Claude Fable 5.2'') working under the author's direction;
+the independent implementations (P2), (P3) and the audits were produced by separate instances of the same system.
+The proofs have not yet been verified line by line by the author or by another human expert; the author takes responsibility for the paper, and the verification package is provided so that the result can be checked independently.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{Wu} S.~Wu, \emph{Measurement-order dependence bounds uncertainty, contextuality, entanglement detection, steering, and Bell nonlocality}, arXiv:2611.24604v2 (14 December 2026; v1: 18 November 2026).
+\bibitem{Krivine} J.-L.~Krivine, \emph{Constantes de Grothendieck et fonctions de type positif sur les sph\`eres}, Adv.\ Math.\ 31 (1979), 16--30. doi:10.1016/0001-8708(79)90017-3.
+\bibitem{Nesterov} Yu.~Nesterov, \emph{Semidefinite relaxation and nonconvex quadratic optimization}, Optim.\ Methods Softw.\ 9 (1998), 141--160. doi:10.1080/10556789808805690.
+\bibitem{BOV} J.~Bri\"et, F.~M.~de Oliveira Filho, F.~Vallentin, \emph{The positive semidefinite Grothendieck problem with rank constraint}, in: ICALP 2010, Lecture Notes in Comput.\ Sci.\ 6198, Springer, 2010, 31--42; doi:10.1007/978-3-642-14165-2\_4; arXiv:0910.5765.
+\bibitem{BBT} J.~Bri\"et, H.~Buhrman, B.~Toner, \emph{A generalized Grothendieck inequality and nonlocal correlations that require high entanglement}, Comm.\ Math.\ Phys.\ 305 (2011), 827--843; doi:10.1007/s00220-011-1280-3; arXiv:0901.2009 (under the title \emph{A generalized Grothendieck inequality and entanglement in XOR games}).
+\bibitem{LiTam} C.-K.~Li, B.-S.~Tam, \emph{A note on extreme correlation matrices}, SIAM J.\ Matrix Anal.\ Appl.\ 15 (1994), 903--908. doi:10.1137/S0895479892240683.
+\bibitem{GPW} R.~Grone, S.~Pierce, W.~Watkins, \emph{Extremal correlation matrices}, Linear Algebra Appl.\ 134 (1990), 63--70. doi:10.1016/0024-3795(90)90006-X.
+\bibitem{AII} D.~Avis, H.~Imai, T.~Ito, \emph{On the relationship between convex bodies related to correlation experiments with dichotomic observables}, J.\ Phys.\ A 39 (2006), 11283--11299; doi:10.1088/0305-4470/39/36/010; arXiv:quant-ph/0605148.
+\bibitem{BM} F.~Barahona, A.~R.~Mahjoub, \emph{On the cut polytope}, Math.\ Programming 36 (1986), 157--173. doi:10.1007/BF02592023.
+\bibitem{ZCG} E.~Zambrini Cruzeiro, N.~Gisin, \emph{How many settings can a tight Bell inequality require?}, arXiv:2611.37893 (27 November 2026).
+\bibitem{SR} A.~Steffinlongo, M.~J.~Renner, \emph{An alternative approach to nonlocality: The one-sided Bell polytope}, arXiv:2612.17107 (10 December 2026).
+\bibitem{AGT} A.~Ac\'in, N.~Gisin, B.~Toner, \emph{Grothendieck's constant and local models for noisy entangled quantum states}, Phys.\ Rev.\ A 73 (2006), 062105; doi:10.1103/PhysRevA.73.062105; arXiv:quant-ph/0606138.
+\end{thebibliography}
+
+\end{document}

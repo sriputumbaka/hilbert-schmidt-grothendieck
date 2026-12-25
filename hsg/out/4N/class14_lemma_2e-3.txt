@@ -1,0 +1,66 @@
+  model gamma=(1.0, 3.0) columns=((1, -1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(3.0, 3.0) columns=((-1, 1),): estimate 0.3333, PROVED rho <= 0.35 (66 boxes)
+  model gamma=(1.0, 1.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.02 (526 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((-1, 1, 0), (0, -1, 1)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, 1, -1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, -1, 1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((-1, 1, 0), (0, 1, -1)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 3.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(2.0, 2.0, 2.0) columns=((-1, 0, 1), (-1, 1, 0), (0, 1, -1)): estimate 2.4010, PROVED rho <= 2.45 (27507 boxes)
+  model gamma=(1.0, 1.0, 1.0, 3.0) columns=((-1, 1, 1, -1),): estimate 1.9996, PROVED rho <= 2.01 (61864 boxes)
+  model gamma=(1.0, 1.0, 2.0, 2.0) columns=((0, 0, -1, 1), (1, 1, -1, -1)): estimate 2.3419, PROVED rho <= 2.39 (703704 boxes)
+tight faces 54 (all signs); model constants proved in 2s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 512, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 1024, examined 896, smallest width 1.00e+00
+  depth 4: open boxes 2048, examined 1920, smallest width 1.00e+00
+  depth 5: open boxes 4088, examined 3968, smallest width 5.00e-01
+  depth 6: open boxes 7768, examined 8056, smallest width 5.00e-01
+  depth 7: open boxes 14728, examined 15824, smallest width 5.00e-01
+  depth 8: open boxes 23440, examined 30552, smallest width 5.00e-01
+  depth 9: open boxes 26792, examined 53992, smallest width 2.50e-01
+  depth 10: open boxes 42376, examined 80784, smallest width 2.50e-01
+  depth 11: open boxes 52376, examined 123160, smallest width 2.50e-01
+  depth 12: open boxes 62160, examined 175536, smallest width 2.50e-01
+  depth 13: open boxes 63816, examined 237696, smallest width 1.25e-01
+  depth 14: open boxes 112488, examined 301512, smallest width 1.25e-01
+  depth 15: open boxes 145520, examined 414000, smallest width 1.25e-01
+  depth 16: open boxes 165208, examined 559520, smallest width 1.25e-01
+  depth 17: open boxes 149344, examined 724728, smallest width 6.25e-02
+  depth 18: open boxes 263784, examined 874072, smallest width 6.25e-02
+  depth 19: open boxes 306880, examined 1137856, smallest width 6.25e-02
+  depth 20: open boxes 292120, examined 1444736, smallest width 6.25e-02
+  depth 21: open boxes 189216, examined 1736856, smallest width 3.12e-02
+  depth 22: open boxes 332544, examined 1926072, smallest width 3.12e-02
+  depth 23: open boxes 400456, examined 2258616, smallest width 3.12e-02
+  depth 24: open boxes 458352, examined 2659072, smallest width 3.12e-02
+  depth 25: open boxes 466272, examined 3117424, smallest width 1.56e-02
+  depth 26: open boxes 869040, examined 3583696, smallest width 1.56e-02
+  depth 27: open boxes 1063632, examined 4452736, smallest width 1.56e-02
+  depth 28: open boxes 1189200, examined 5516368, smallest width 1.56e-02
+  depth 29: open boxes 1108056, examined 6705568, smallest width 7.81e-03
+  depth 30: open boxes 2095632, examined 7813624, smallest width 7.81e-03
+  depth 31: open boxes 2638272, examined 9909256, smallest width 7.81e-03
+  depth 32: open boxes 2909480, examined 12547528, smallest width 7.81e-03
+  depth 33: open boxes 2704032, examined 15457008, smallest width 3.91e-03
+  depth 34: open boxes 5140632, examined 18161040, smallest width 3.91e-03
+  depth 35: open boxes 6322816, examined 23301672, smallest width 3.91e-03
+  depth 36: open boxes 6919208, examined 29624488, smallest width 3.91e-03
+  depth 37: open boxes 6484560, examined 36543696, smallest width 1.95e-03
+  depth 38: open boxes 11783232, examined 43028256, smallest width 1.95e-03
+  depth 39: open boxes 12442000, examined 54811488, smallest width 1.95e-03
+  depth 40: open boxes 11447344, examined 67253488, smallest width 1.95e-03
+  depth 41: open boxes 8116320, examined 78700832, smallest width 9.77e-04
+  depth 42: open boxes 12121440, examined 86817152, smallest width 9.77e-04
+  depth 43: open boxes 12536992, examined 98938592, smallest width 9.77e-04
+  depth 44: open boxes 10933856, examined 111475584, smallest width 9.77e-04
+  depth 45: open boxes 6388896, examined 122409440, smallest width 4.88e-04
+  depth 46: open boxes 8896272, examined 128798336, smallest width 4.88e-04
+  depth 47: open boxes 8281680, examined 137694608, smallest width 4.88e-04
+  depth 48: open boxes 5738512, examined 145976288, smallest width 4.88e-04
+  depth 49: open boxes 1801296, examined 151714800, smallest width 2.44e-04
+  depth 50: open boxes 1911456, examined 153516096, smallest width 2.44e-04
+  depth 51: open boxes 1030976, examined 155427552, smallest width 2.44e-04
+  depth 52: open boxes 214208, examined 156458528, smallest width 2.44e-04
+  depth 53: open boxes 0, examined 156672736, smallest width 2.44e-04
+PROVED (lemma2): G <= 6 for all angles and all sigma in [0, 0.002]; boxes examined 156672736; split 78336304, certified A 123236, FACE 42777240, C1 18416704, FA 17019252; smallest split width 0.000244; 370s

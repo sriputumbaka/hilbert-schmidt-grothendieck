@@ -1,0 +1,1 @@
+faces with type-II columns: 360 distinct raw models: 192 faces whose file rho is smaller than the re-proved rho: 0 ; exactly equal: 360

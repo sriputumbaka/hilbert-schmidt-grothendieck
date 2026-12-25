@@ -1,0 +1,82 @@
+  model gamma=(1.0, 1.0, 3.0, 5.0) columns=((-1, 1, 1, -1),): estimate 1.2675, PROVED rho <= 1.28 (744232 boxes)
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((1, -1, -1, 1),): estimate 1.1116, PROVED rho <= 1.13 (105982 boxes)
+  model gamma=(3.0, 5.0) columns=((1, -1),): estimate 0.2679, PROVED rho <= 0.28 (66 boxes)
+  model gamma=(1.0, 3.0) columns=((1, -1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, 1, 0, -1), (1, -1, 1, -1)): estimate 1.9999, PROVED rho <= 2.01 (34100 boxes)
+  model gamma=(3.0, 3.0) columns=((-1, 1),): estimate 0.3333, PROVED rho <= 0.35 (66 boxes)
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((0, 0, -1, 1), (1, -1, 0, 0)): estimate 1.3434, PROVED rho <= 1.36 (97128 boxes)
+  model gamma=(1.0, 1.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.02 (526 boxes)
+  model gamma=(1.0, 1.0, 3.0, 5.0) columns=((-1, 1, 0, 0), (0, 0, 1, -1)): estimate 1.2964, PROVED rho <= 1.31 (1290096 boxes)
+  model gamma=(1.0, 1.0, 3.0, 5.0) columns=((-1, 1, -1, 1),): estimate 1.2674, PROVED rho <= 1.28 (744246 boxes)
+  model gamma=(1.0, 2.0, 2.0, 5.0) columns=((-1, 1, 1, -1), (0, -1, 1, 0)): estimate 1.9999, PROVED rho <= 2.01 (37492 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, 0, 0), (1, 1, -1, -1)): estimate 1.9999, PROVED rho <= 2.01 (9304 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, 0, 1, 0), (-1, 1, -1, 1), (0, 1, 0, -1)): estimate 2.3830, PROVED rho <= 2.4 (1128988 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, 1, 0, 0), (0, 0, 1, -1), (1, 1, -1, -1)): estimate 2.3851, PROVED rho <= 2.4 (1191616 boxes)
+  model gamma=(1.0, 5.0) columns=((1, -1),): estimate 1.0000, PROVED rho <= 1.01 (38 boxes)
+  model gamma=(1.0, 2.0, 5.0) columns=((0, 1, -1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (961 boxes)
+  model gamma=(3.0, 3.0, 4.0) columns=((-1, 0, 1), (0, 1, -1)): estimate 0.8404, PROVED rho <= 0.86 (3329 boxes)
+  model gamma=(1.0, 2.0, 2.0, 5.0) columns=((0, -1, 1, 0), (1, -1, -1, 1)): estimate 1.9999, PROVED rho <= 2.01 (37492 boxes)
+  model gamma=(3.0, 5.0) columns=((-1, 1),): estimate 0.2679, PROVED rho <= 0.28 (66 boxes)
+  model gamma=(1.0, 1.0, 4.0, 4.0) columns=((-1, 1, 1, -1), (0, 0, -1, 1)): estimate 2.0264, PROVED rho <= 2.04 (1916768 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, 1, 0, -1), (1, -1, -1, 1)): estimate 2.2466, PROVED rho <= 2.26 (2357888 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((-1, 1, 1, -1), (0, 0, 1, -1), (0, 1, -1, 0)): estimate 2.9999, PROVED rho <= 3.01 (74948 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, -1, 1, 1), (-1, 1, 0, 0)): estimate 1.9999, PROVED rho <= 2.01 (9304 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, -1, 1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 3.0, 4.0) columns=((0, 1, -1), (1, 0, -1)): estimate 1.3432, PROVED rho <= 1.36 (9091 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((-1, 1, 1, -1), (0, 1, 0, -1)): estimate 2.2466, PROVED rho <= 2.26 (2357888 boxes)
+  model gamma=(1.0, 3.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.01 (48 boxes)
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((-1, -1, 1, 1),): estimate 1.1123, PROVED rho <= 1.13 (114046 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, -1, 1), (-1, 1, 0, 0)): estimate 2.3324, PROVED rho <= 2.35 (1602588 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 0, 0, 1), (-1, 1, -1, 1), (0, 1, 0, -1)): estimate 2.9999, PROVED rho <= 3.01 (99970 boxes)
+  model gamma=(1.0, 2.0, 3.0) columns=((0, 1, -1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (1607 boxes)
+  model gamma=(1.0, 3.0, 3.0, 3.0) columns=((0, -1, 0, 1), (1, 0, -1, 0)): estimate 1.3427, PROVED rho <= 1.36 (84384 boxes)
+  model gamma=(3.0, 3.0, 4.0) columns=((0, 1, -1), (1, 0, -1)): estimate 0.8404, PROVED rho <= 0.86 (3329 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, 0, 1, -1), (0, 1, 0, -1), (1, -1, 0, 0)): estimate 2.4073, PROVED rho <= 2.42 (469324 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, -1, 0, 1), (0, 0, 1, -1), (1, -1, 0, 0)): estimate 2.4073, PROVED rho <= 2.42 (469324 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, 0, -1, 1), (0, 1, -1, 0), (1, -1, -1, 1)): estimate 2.9999, PROVED rho <= 3.01 (74948 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((-1, 1, -1, 1), (0, 1, 0, -1)): estimate 1.9999, PROVED rho <= 2.01 (34100 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, 0, 0), (1, -1, -1, 1)): estimate 2.3330, PROVED rho <= 2.35 (1602588 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, -1, 1), (0, 1, -1, 0), (1, 0, -1, 0)): estimate 2.9999, PROVED rho <= 3.01 (103574 boxes)
+  model gamma=(1.0, 3.0, 4.0) columns=((-1, 0, 1), (0, 1, -1)): estimate 1.3432, PROVED rho <= 1.36 (9091 boxes)
+  model gamma=(1.0, 1.0, 4.0, 4.0) columns=((-1, 1, -1, 1), (0, 0, -1, 1)): estimate 2.0181, PROVED rho <= 2.06 (610402 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, -1, 0, 1), (1, -1, -1, 1)): estimate 2.2466, PROVED rho <= 2.26 (2357888 boxes)
+  model gamma=(1.0, 2.0, 5.0) columns=((0, -1, 1), (1, -1, 0)): estimate 2.0000, PROVED rho <= 2.01 (961 boxes)
+  model gamma=(1.0, 5.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.01 (38 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((0, 0, -1, 1), (0, 1, 0, -1), (1, -1, 1, -1), (1, 0, -1, 0)): estimate 3.3544, PROVED rho <= 3.4 (1513680 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, -1, 0, 1), (1, -1, 1, -1)): estimate 1.9999, PROVED rho <= 2.01 (34100 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, 1, 1, -1), (1, -1, 1, -1)): estimate 2.0000, PROVED rho <= 2.01 (9099056 boxes)
+  model gamma=(2.0, 2.0, 2.0, 4.0) columns=((-1, -1, 1, 1), (-1, 1, 1, -1)): estimate 2.0000, PROVED rho <= 2.01 (10617356 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, 1, -1), (0, 0, -1, 1), (1, 1, -1, -1)): estimate 2.9999, PROVED rho <= 3.04 (180538 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, -1, 1, 1), (-1, 1, -1, 1), (0, 0, -1, 1)): estimate 2.9999, PROVED rho <= 3.04 (180770 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 1, -1, 1), (0, 0, -1, 1), (1, 1, -1, -1)): estimate 2.9999, PROVED rho <= 3.04 (180770 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 0, 0, 1), (0, 1, 0, -1), (1, -1, 1, -1)): estimate 2.9999, PROVED rho <= 3.01 (99970 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((0, 0, 1, -1), (0, 1, -1, 0), (1, -1, -1, 1)): estimate 2.9999, PROVED rho <= 3.01 (74948 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((-1, 1, 1, -1), (0, 0, -1, 1), (0, 1, -1, 0)): estimate 2.9999, PROVED rho <= 3.01 (74948 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((0, 1, -1, 0), (1, -1, 1, -1), (1, 0, -1, 0)): estimate 2.9999, PROVED rho <= 3.01 (103574 boxes)
+  model gamma=(1.0, 2.0, 3.0, 4.0) columns=((-1, 1, 1, -1), (0, -1, 0, 1)): estimate 2.2466, PROVED rho <= 2.26 (2357888 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 0, 0, 1), (0, 0, -1, 1), (0, 1, -1, 0), (1, -1, -1, 1)): estimate 3.3546, PROVED rho <= 3.4 (1513308 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 0, 0, 1), (-1, 1, 1, -1), (0, -1, 1, 0), (0, 0, 1, -1)): estimate 3.3546, PROVED rho <= 3.4 (1513308 boxes)
+  model gamma=(2.0, 2.0, 3.0, 3.0) columns=((-1, 0, 0, 1), (-1, 1, 1, -1), (0, 0, 1, -1), (0, 1, -1, 0)): estimate 3.3546, PROVED rho <= 3.4 (1513308 boxes)
+  model gamma=(3.0, 3.0, 4.0) columns=((-1, 0, 1), (0, -1, 1)): estimate 0.8404, PROVED rho <= 0.89 (1417 boxes)
+tight faces 48 (all signs); model constants proved in 96s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 512, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 1024, examined 896, smallest width 1.00e+00
+  depth 4: open boxes 2048, examined 1920, smallest width 1.00e+00
+  depth 5: open boxes 4096, examined 3968, smallest width 5.00e-01
+  depth 6: open boxes 7936, examined 8064, smallest width 5.00e-01
+  depth 7: open boxes 15044, examined 16000, smallest width 5.00e-01
+  depth 8: open boxes 25744, examined 31044, smallest width 5.00e-01
+  depth 9: open boxes 31440, examined 56788, smallest width 2.50e-01
+  depth 10: open boxes 40368, examined 88228, smallest width 2.50e-01
+  depth 11: open boxes 48576, examined 128596, smallest width 2.50e-01
+  depth 12: open boxes 52456, examined 177172, smallest width 2.50e-01
+  depth 13: open boxes 47040, examined 229628, smallest width 1.25e-01
+  depth 14: open boxes 56376, examined 276668, smallest width 1.25e-01
+  depth 15: open boxes 53688, examined 333044, smallest width 1.25e-01
+  depth 16: open boxes 33508, examined 386732, smallest width 1.25e-01
+  depth 17: open boxes 5712, examined 420240, smallest width 6.25e-02
+  depth 18: open boxes 1912, examined 425952, smallest width 6.25e-02
+  depth 19: open boxes 324, examined 427864, smallest width 6.25e-02
+  depth 20: open boxes 0, examined 428188, smallest width 6.25e-02
+PROVED (lemma2): G <= 10 for all angles and all sigma in [0, 0.002]; boxes examined 428188; split 214030, certified A 50496, FACE 32802, C1 4, FA 130856; smallest split width 0.0625; 97s

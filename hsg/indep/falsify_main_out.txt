@@ -1,0 +1,6 @@
+face chain: tests 224553252 violations(>1e-12) 0 max excess 1.7763568394002505e-15
+C1 pointwise: tests 77979244 violations 0 max G-6 -3.5849812007882065e-10
+sigma=2e-05: max G found 5.999993308508, (6-G)/sigma = 0.3346
+sigma=1e-05: max G found 5.999996657888, (6-G)/sigma = 0.3342
+sigma=1e-06: max G found 5.999999666389, (6-G)/sigma = 0.3336
+sigma=1e-07: max G found 5.999999966658, (6-G)/sigma = 0.3334

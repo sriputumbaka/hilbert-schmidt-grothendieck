@@ -1,0 +1,9 @@
+small class 00 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 696
+small class 01 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 252
+small class 02 : charts PROVED 0 ; NOT PROVED 0 ; timed out (10 s) 8 ; boxes 0
+small class 03 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 3628
+small class 04 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 416
+small class 05 : charts PROVED 2 ; NOT PROVED 2 ; timed out (10 s) 4 ; boxes 2089794
+small class 06 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 96824
+small class 07 : charts PROVED 1 ; NOT PROVED 0 ; timed out (10 s) 7 ; boxes 75
+small class 08 : charts PROVED 8 ; NOT PROVED 0 ; timed out (10 s) 0 ; boxes 118424

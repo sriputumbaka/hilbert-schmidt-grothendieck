@@ -1,0 +1,2 @@
+FAILED (not proved)
+STUCK: bound 2.0000000000000075 > beta on a box of width 9.09e-13 (k=0003 q=-0.500000 -0.500000 -0.000000 -0.000000 tau=0.999000000)

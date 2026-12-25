@@ -1,0 +1,2 @@
+n 3 my exact DD vertices 14 cddlib(float, rationalised) vertices 14 same set: True max denominator 4
+n 4 my exact DD vertices 988 cddlib(float, rationalised) vertices 988 same set: True max denominator 16

@@ -1,0 +1,27 @@
+  model gamma=(1.0, 1.0, 1.0, 3.0) columns=((-1, -1, 1, 1),): estimate 1.9999, PROVED rho <= 2.04 (27754 boxes)
+  model gamma=(1.0, 3.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.04 (34 boxes)
+  model gamma=(1.0, 1.0) columns=((-1, 1),): estimate 1.0000, PROVED rho <= 1.05 (270 boxes)
+  model gamma=(1.0, 3.0) columns=((1, -1),): estimate 1.0000, PROVED rho <= 1.04 (34 boxes)
+  model gamma=(1.0, 1.0, 2.0) columns=((-1, 0, 1), (0, 1, -1)): estimate 2.0000, PROVED rho <= 2.05 (71467 boxes)
+tight faces 24 (all signs); model constants proved in 1s
+  depth 1: open boxes 256, examined 128, smallest width 1.00e+00
+  depth 2: open boxes 480, examined 384, smallest width 1.00e+00
+  depth 3: open boxes 768, examined 864, smallest width 1.00e+00
+  depth 4: open boxes 992, examined 1632, smallest width 1.00e+00
+  depth 5: open boxes 1216, examined 2624, smallest width 5.00e-01
+  depth 6: open boxes 1556, examined 3840, smallest width 5.00e-01
+  depth 7: open boxes 2332, examined 5396, smallest width 5.00e-01
+  depth 8: open boxes 1884, examined 7728, smallest width 5.00e-01
+  depth 9: open boxes 2492, examined 9612, smallest width 2.50e-01
+  depth 10: open boxes 2624, examined 12104, smallest width 2.50e-01
+  depth 11: open boxes 3644, examined 14728, smallest width 2.50e-01
+  depth 12: open boxes 1948, examined 18372, smallest width 2.50e-01
+  depth 13: open boxes 1856, examined 20320, smallest width 1.25e-01
+  depth 14: open boxes 1388, examined 22176, smallest width 1.25e-01
+  depth 15: open boxes 1452, examined 23564, smallest width 1.25e-01
+  depth 16: open boxes 164, examined 25016, smallest width 1.25e-01
+  depth 17: open boxes 40, examined 25180, smallest width 6.25e-02
+  depth 18: open boxes 40, examined 25220, smallest width 6.25e-02
+  depth 19: open boxes 8, examined 25260, smallest width 6.25e-02
+  depth 20: open boxes 0, examined 25268, smallest width 6.25e-02
+PROVED (lemma2): G <= 6 for all angles and all sigma in [0, 0.002]; boxes examined 25268; split 12570, certified A 3136, FACE 3808, C1 176, FA 5578; smallest split width 0.0625; 1s

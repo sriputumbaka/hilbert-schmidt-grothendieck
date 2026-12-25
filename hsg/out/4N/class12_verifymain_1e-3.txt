@@ -1,0 +1,1 @@
+PROVED (verify_iv main): G <= 8 for all angles, tau in [0.5, 0.999]; boxes 10952, leaves 6500, largest leaf bound np.float64(7.99999876119977), smallest split 0.0039, 1s

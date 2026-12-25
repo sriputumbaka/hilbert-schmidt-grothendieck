@@ -1,0 +1,2 @@
+PROVED (verify_iv lemma): G <= 10 for all angles, sigma in [0, 0.0001]; boxes 2668792, certified 1334720, smallest split 0.0208, 12s
+PROVED (verify_iv main): G <= 10 for all angles, tau in [0.5, 0.99999]; boxes 115132, leaves 58590, largest leaf bound np.float64(9.999999908738383), smallest split 3.05e-05, 19s

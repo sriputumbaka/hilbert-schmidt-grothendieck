@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the manuscript."
+title: "Verification package for: The Hilbert-Schmidt Grothendieck inequality with constant one when one party has at most four settings"
+authors:
+  - family-names: Putumbaka
+    given-names: Srikanth
+    orcid: "https://orcid.org/0009-0006-0069-2344"
+version: "1.0"
+date-released: "2026-12-25"

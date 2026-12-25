@@ -1,0 +1,4 @@
+class 9 numerical max G on region = beta - 1.673512e-03 ; off=0.90*gap: charts proved 8/8 ; off=1.10*gap: charts proved 7/8
+class 19 numerical max G on region = beta - 2.666258e-03 ; off=0.90*gap: charts proved 8/8 ; off=1.10*gap: charts proved 2/8
+class 25 numerical max G on region = beta - 2.667260e-03 ; off=0.90*gap: charts proved 8/8 ; off=1.10*gap: charts proved 0/8
+class 14: mutation run stopped by hand (0.9*gap claim, gap = 3.37e-4, chart 7 still running after 2.5 min); no result

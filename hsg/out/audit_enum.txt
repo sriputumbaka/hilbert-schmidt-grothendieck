@@ -1,0 +1,11 @@
+1 21
+2 103
+3 191
+4 535
+5 563
+6 819
+7 963
+8 988
+vertices 988
+classes 26
+match table orbits: True
